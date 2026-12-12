@@ -60,13 +60,14 @@ Loot Sense tells you when a new version is out.
 |---|---|
 | Hover an item, press **Ctrl+C** | The overlay prices it (it never takes focus from the game) |
 | Keep pressing Ctrl+C through your stash | Each new item replaces the last one |
-| **Ctrl+Shift+L** | Brings the overlay back after it fades |
+| **Ctrl+Shift+L** | Shows or hides the overlay |
+| Right-click the overlay | Hides it |
 | Drag the overlay | Moves it; it remembers where you put it |
 | Double-click the overlay | Opens the main window |
 
-**Your shop:** press Ctrl+C once on one of your own listed items (one with a
+**Your shop:** press Ctrl+C on two of your own listed items (ones with a
 price note). Loot Sense then finds your listings by itself and checks them
-regularly.
+regularly. The shop panel says whose shop it's watching.
 
 **Loot filter:** follow NeverSink's **4-Very-Strict** filter on pathofexile.com
 (Item Filters) first, then pick **LootSense-NeverSink** in the game's options.
@@ -102,15 +103,21 @@ settings; to remove everything, also delete the `.loot_sense` folder and any
 backups.
 
 **What does it connect to?**
-Only the Path of Exile website (the trade site), poe.ninja and poe2scout (for
-prices), and this page to see if there's a new version.
-No tracking, no ads, no accounts. It only looks at copied text that is a Path
+- **pathofexile.com** (the trade site): the item you checked, to find what
+  sells like it, and for your shop, your account name.
+- **poe.ninja** and **poe2scout**: currency and unique prices for your league.
+- **GitHub** (this page), to see if there's a new version (turn off *Tell me when a new
+  version is out* in Settings to stop it).
+
+Each request names the app and its version. Apart from your account name on
+the trade site, nothing about you or your PC is sent. No tracking, no ads, no
+accounts. It only looks at copied text that is a Path
 of Exile item; anything else you copy is ignored.
 
 **How do I know my download is the real one?**
 Download only from this page. Each release lists a SHA-256 checksum: in
 PowerShell, `Get-FileHash` on the file you downloaded (for example
-`Get-FileHash LootSense-Setup-1.2.0.exe`) should print the same one.
+`Get-FileHash LootSense-Setup-1.2.9.exe`) should print the same one.
 
 **Is it free?**
 Yes, completely: no ads, no premium version, no account. If it saves you some

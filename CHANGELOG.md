@@ -1,5 +1,304 @@
 # Changelog
 
+## 1.5.1 - 2026-12-21
+
+**Coming from 1.2.9? The big stuff since then:**
+- The loot filter loads in PoE2 1.0 again. The game refused 1.2.9's filter over the renamed shields.
+- An endgame filter: a stack shows what the whole stack is worth, waystones and unidentified rares get their own
+  looks, and you can put your own rules on top.
+- Fewer wild prices on thin markets, and never a blank "No price". An item nobody lists gets a low-confidence
+  ~10ex to start.
+- Faster checks: pages load at the same time, and a second search goes out early when the trade limit has room.
+- Press F6 in game to reload the filter.
+
+Everything else is in the [full changelog](https://github.com/Jetttyy777/LootSense/blob/main/CHANGELOG.md).
+
+**Pricing**
+- Items with lots of attributes (two or more Strength / Dexterity / Intelligence
+  adding up to 50 or more) are now priced against items with about as many, so a
+  ring with 81 attributes isn't priced like one with a few.
+
+## 1.5.0 - 2026-12-21
+
+### Loot filter: the endgame upgrade
+The filter takes the best endgame ideas of the three most followed PoE2 filters and runs them on live prices. Every
+new rule starts in maps (area 65+), so the campaign looks the same as before.
+- A stack shows what the whole stack is worth. 5 Breach Splinters at 20ex each light up like a 100ex drop, and a
+  stack worth 30+ divines gets its own jackpot look: the biggest label, a pink beam and the loudest sound.
+- Waystones: one with lots of mods (5+, or 7+ on a corrupted one) stands out in purple, delirious and instilled
+  ones get their own look, and from tier 6 maps plain white and blue waystones 3+ tiers below your map are hidden.
+  Rare, corrupted and enchanted ones always show.
+- Unidentified rares in maps show how high their mods can roll: the game's best two grades get a big label and a
+  blue diamond on the minimap, the next grade a smaller one.
+- Tablets: a rare tablet is the big one; plain white tablets hide from area 70.
+- Small gold piles (under 250) hide from area 70. Big piles still light up.
+- Currency, omens, fragments and augments no price source knows yet show in pink instead of quietly: a brand-new
+  item could be worth anything.
+- Sounds follow value: the more it's worth, the louder it plays.
+- Your own rules: write them in `my_filter_rules.filter` in your Loot Sense folder and they go on top of the filter
+  on every rebuild, so they win. The file is made for you with an example. If a line in it isn't filter text the
+  file is left out, so one typo can't break the whole filter.
+
+### Pricing
+- A cheaper better item that has been up for sale 4 hours or more now counts. Your Commander Sword read 53ex because
+  a better Commander Sword at 20ex, listed 7 hours, was skipped as a possible mistake - a mistake that cheap gets
+  bought in minutes. It now reads 16ex. Your Sol Finger ring read 56ex the same way; it now reads 11ex, what the app
+  said for it later that day. Your Pandemonium Scarab amulet (a better one at 1 chaos, up almost 6 hours) goes from
+  4 chaos to about 1 chaos.
+- A better item that has sat unsold for days no longer sets how high yours can go. Your Pain Gutter showed a range
+  up to ~800ex off a 3 divine sword nobody had bought in a week; now it says the price rests on one cheap listing
+  and stops there.
+- "Vendor it" gets checked too: when sellers of your item's own base were asking 10ex+, the app looks again a day
+  later (only with spare trade room, a few an hour), and if those sold the sale report flags the vendor call as maybe wrong.
+- A fractured mod from the Reforging Bench on a white or blue base is now matched only against bases with the same
+  mod fractured, and when only other bases are listed the check says "nothing listed on its own base".
+- Weapons, waystones and crafting bases pick their search by how many listings are on their own base. A search padded
+  with other bases no longer wins: your Pain Gutter was priced off 8 better Arming Longswords while a wider search held 17.
+- An item that only better copies are listed for says low confidence, not medium, and the price notes say why that
+  search was picked.
+
+### Price checks
+- When the trade limit is already busy, cheap items no longer send a wider search early for nothing, so your next
+  check doesn't wait. With room to spare, checks stay as fast as before.
+
+## 1.4.9 - 2026-12-21
+
+### Price checks
+- Cheap items check faster. When a full page of your item's own base all sells under the 10ex vendor line, the app
+  no longer runs its extra wider search: that search only ever finds cheaper ones, so the answer was "vendor it"
+  either way. One evening a third of all searches were this, and a Toxic Quiver waited 49 s on the trade limits
+  for it.
+- A check no longer says "copy it again in a minute" when only a search it didn't use came back short. Your Skull
+  Cry sceptre was priced fine on 20 listings, but a spare wider search hit the fetch limit and the whole check was
+  thrown out, twice.
+- Checks spend a little less time building their searches (stat names are looked up once, not every search).
+
+### Pricing
+- Belts are searched on their charm slots again. "Has 1 Charm Slot" was searched as the wrong kind of stat and found
+  nothing, so a belt could come back "nothing like it is listed". Belt prices can move, so your listings get
+  re-priced once.
+
+## 1.4.8 - 2026-12-21
+
+### Price checks
+- When the trade site is slow (busy evenings, a fresh league), a check no longer gets cut short. The app gives each
+  check a time limit, and the seconds the trade site spent answering slower than normal counted against it, so a
+  check could stop before its second search and price off fewer listings. Those seconds don't count now (a check
+  still stops if the site crawls for a whole minute), and the check's log says how much of its time was the trade
+  site being slow.
+- Checks that need a second, wider search are several seconds faster: that search now goes out at the same time as
+  the first one instead of after it. It only does this when your trade limits have plenty of room, and a check that
+  turns out not to need it has spent one extra search. Same searches, same listings, same prices.
+- Weapon checks are a few seconds faster still. When your weapon's own base has only a few listings, the search
+  on other bases now goes out as soon as that count is known, while the first listings are still loading. Same
+  searches, same listings, same prices. It waits its turn as before when your trade limits are close.
+- Checking items back to back now sends the second search early much more often. It used to need room for three
+  more searches; jewellery and armour only ever use two. Today half of these checks skipped it and took 9.5 s
+  instead of 5.6 s. The check's log now says when it was skipped and why.
+- If the first search's listings fail to load (a dropped connection, a timeout) after the other-base search has
+  already gone out, its listings are kept and priced instead of thrown away.
+
+### Pricing
+- A rare weapon with only three or four listings on its own base, every one of them a clearly better item, is no
+  longer priced off those better items. A Saw Blade with physical damage and attack speed read 30ex because four
+  far better Saw Blades (crit, added lightning, +2 melee) asked 3-10 chaos, while twenty swords on other bases with
+  its mods asked 1ex each. When other bases are a real market like that, they set the price: here it says vendor.
+  Your listings get re-priced once after the update.
+
+### Fixes
+- Sale tracking counts each item once: the same ring checked several times within a few hours against mostly the
+  same listings was re-checked as several items, so one sale counted up to four times.
+
+## 1.4.7 - 2026-12-21
+
+### Pricing
+- Weapons with "increased Critical Hit Chance" get found on the trade site again. The crit roll was searched as the
+  jewellery stat, which no weapon has, so the first search matched nothing and some plain campaign weapons ended at
+  "list at ~10ex" off no comps while look-alikes sold for ~1ex.
+
+### Logs
+- Every price check now notes the exact stats each search asked for, how long each trade request took and how long
+  the app's own limits held it, and how sure the price was off how many listings.
+- A check that found nothing is saved too, so it can be looked at later.
+- The slow-check log keeps the last session instead of starting empty on each launch, and a check waiting on one
+  answer takes one line, not a page.
+- The background price double-check no longer re-checks an item you already checked again later (it spent
+  trade searches on old prices a newer check had already fixed).
+- Sold-item tracking writes down when a re-check is skipped or late and why (the app was closed, the item was
+  under the vendor line), so missing sale data can be explained.
+
+## 1.4.6 - 2026-12-21
+
+### Filter
+- New filter setting: hide plain blue weapons and armour in the campaign from an area level you pick. Blues with
+  quality or a socket (bench salvage), blue rings, amulets and belts, the leveling bases you want and anything the
+  live prices say is worth money still show.
+
+### Fixes
+- A listing you price-checked, got "vendor it" (or a price a third of your ask or less) on, and then took down no
+  longer counts as a sale at its old price.
+
+### Pricing
+- A plain rare weapon with only one or two copies of its own base listed, while ten or more of the same kind on
+  other bases sit at 1-2ex, now says "vendor it" instead of "list at ~10ex": nobody pays 10ex for it when twenty
+  like it go for 1ex. Your listings get re-priced once after the update.
+
+## 1.4.5 - 2026-12-21
+
+### Fixes
+- A price card fades after your fade time (4 s) again. Some cards stayed up 12 s, and up to 30 s more while
+  the mouse was on them.
+- A mouse that was already sitting where the card pops up (looting, in your stash) no longer holds the card
+  up.
+
+## 1.4.4 - 2026-12-21
+
+### Faster
+- A price check waits on the trade site less: each search's two pages of listings are asked for at the
+  same time instead of one after the other. When the trade site is slow (2-4 s an answer), a big check is
+  about a third quicker. Same number of requests as before.
+
+## 1.4.3 - 2026-12-21
+
+**Prices**
+- A rare weapon whose own base has only two listings, both better than yours, isn't priced just under
+  them anymore. A level 35 Plated Mace (+1 melee, 79% physical, lightning) read 210ex off two better
+  Plated Maces at 19 chaos and 1 divine, while 20 maces on other bases with the same mods asked 1-6ex.
+  It now reads ~10ex. Your listings are re-priced once with this fix.
+- A jewel with "Triggered Spells deal 16% increased Spell Damage" isn't searched as a plain spell damage
+  jewel anymore. A Sapphire read 490ex off plain spell damage jewels at 2-10 divine.
+
+**Fixes**
+- A price card fades on time again. It stayed up for good while the mouse was over it.
+
+## 1.4.2 - 2026-12-21
+
+**Prices**
+- A rare weapon with only a few listings on its own base isn't priced off wild asks anymore. A level 35
+  Sickle Sword read 113ex off three Sickle Swords at 15, 584 and 1168ex. The 15ex one was better than
+  yours, but the app skipped it as a possible mistake, while 19 swords on other bases with the same
+  mods asked 1ex. When enough sellers on other bases ask that little, the cheap one counts: the sword
+  now reads 12ex.
+- While a check runs, the card says when the trade site is slow ("it's slow right now (last check
+  31 s)"), so a long check doesn't look stuck.
+- Your listings are re-priced once with this fix when the app starts.
+- A Superior item (quality) or one with a rune socket that's worth less than your vendor line says
+  "Salvage it" instead of "Vendor it": the salvage bench gives quality currency or Artificer's shards
+  for it, more than the vendor pays.
+
+**Loot filter**
+- After a game patch the filter picks up the game's new item names right away. Patch 1.0.0c renamed
+  Crimson Copper, Leather and Silver to Sanguar Resin, Thread and Oil, and the filter kept the old
+  names for up to a day. One name the game no longer knows and it refuses the whole filter.
+
+## 1.4.1 - 2026-12-21
+
+**Prices**
+- A plain white base (no mods) is priced off its cheapest copies. Cheap whites used to be thrown out as
+  "dumps", and a level 5 white spear with copies at 1 and 2ex read 15ex off sellers asking 4 chaos who
+  never sold. It now says vendor it.
+- Targes are priced as shields. They were priced like body armour, and their own "% increased Armour
+  and Evasion" line (and a hybrid shield's) wasn't counted at all.
+- When listings come back but none is like your item, the vendor line says so instead of "no priced
+  listings matched".
+- Your listings are re-priced once with these fixes when the app starts.
+
+## 1.4.0 - 2026-12-21
+
+**Loot filter**
+- Superior (quality) and socketed white and blue gear always shows in the campaign, even with whites
+  hidden: take it to the salvage bench for quality currency and Artificer's shards.
+- The Loot Sense filter loads again in 1.0. Path of Exile 2 1.0 split shields into
+  Tower Shields, Crest Shields and Targes, and the game refused the whole filter over
+  the old name. Daggers, swords and the new traps are in the filter too now.
+- The filter only names items that exist in 1.0. A price site still listed an old
+  rune name, and one unknown name is enough for the game to refuse the filter.
+- A 1.0 shield with an extra socket from a Vaal Orb is priced with that socket in mind.
+- The bases the filter learned to hide or show from your past loot are checked against
+  1.0 too, so an old base name from before 1.0 can't make the game refuse the filter.
+- The same goes for the names you hide yourself in filter_prefs.json ("hide").
+- On a new league the filter gets the game's new item list right away. It kept the old
+  one for up to a day and left every new item out of the filter until then.
+- You can hide plain white weapons and armour sooner than act 3: put
+  `"hide_whites_from": 1` in the "build" part of filter_prefs.json (any area level
+  works). That hides your build's own white pieces and white rings, amulets and
+  belts too; flasks and charms still show.
+- The filter learns from your own shop. A base that sold for you stands out more
+  (rares on it, and white or blue ones from item level 79); a unique base one of
+  yours sold on for 10ex or more gets a louder look. A base you listed twice or more
+  and never sold gets quieter, but it still shows - your sales never hide anything.
+  Sales from the last 60 days count. To turn it off, put `"learn_sales": false` in
+  filter_prefs.json.
+- The app panel says "reload the filter" only when the filter actually got new rules,
+  so you know when a reload in the game's options is worth it.
+- Press F6 in the game to load the new filter rules: the app types /reloaditemfilter in
+  chat for you. The panel's note now says so.
+- The filter looks cleaner in the game and matches NeverSink's colours. Nothing new is
+  shown or hidden - only the looks changed:
+  - Currency worth 10ex or more has NeverSink's salmon look. Its old amber looked like
+    NeverSink's cheapest currency.
+  - Uniques use NeverSink's brown, and the valuable unique bases look like NeverSink's
+    top uniques.
+  - The map icon's size tells you the value: big for 100ex and up, middle for 10ex and
+    up, small for the rest. Its shape tells you the kind: circle for currency, star for
+    uniques, diamond for bases, triangle for rares.
+  - Gear for your build gets a cyan pentagon on the map, so it no longer looks like
+    NeverSink's uncut gems. Bases that sold for you are orange.
+  - The quiet labels are easier to read on snow and sand.
+  - Uncut gems keep their gem colour and NeverSink's cyan triangle at every price. A
+    level 18 uncut gem looked exactly like a Chaos Orb before.
+  - Big gold piles (2,000 and up) get a white frame, a beam and a map icon.
+
+**Prices**
+- An item with nothing like it on the market never says "No price": it gets a low-confidence
+  ~10ex to start (weak ones: sell to a vendor if it hasn't sold in a day).
+- A good rare whose exact rolls match nothing on the market gets a price again. Its first
+  search came back empty and the check stopped there with "No price"; now it searches
+  once more without its weakest mod and prices off what that finds.
+- Tower shields, crest shields, targes and the new traps are priced against their own
+  kind. Before, their searches looked at every item with the same mods, so a shield
+  could be priced against rings and boots. Your listings are re-priced once.
+- A price check says in one line what its price stands on, for example "3 alike at
+  12-14ex - the cheaper one is missing life" or "but a better one asks 10ex - priced
+  under it". The prices themselves are the same as before.
+- Once a week Loot Sense compares its prices with what really sold and writes what it
+  found to price_self_check.txt in its data folder: which kinds of items it prices too
+  high or too low, with the numbers. It changes nothing on its own.
+
+**Your shop**
+- The shop panel puts the to-dos worth the most money first, and lists your other
+  listings under "Fine as listed", so you see your whole shop in one look.
+- Your listings whose market moves get re-checked first. A listing whose market
+  hasn't moved in its last few checks is re-checked a bit less often.
+
+**App**
+- Loot Sense no longer blinks red on the taskbar (or holds up a hidden taskbar) when
+  it starts while you're in the game, after an update or a restart. It starts in the
+  tray instead: click the tray icon to open it.
+- That start to the tray no longer shows the "Loading" card over the game either.
+- A trade restriction longer than an hour is remembered in full. Before, it was saved
+  as one hour, and restarting Loot Sense could send a search into the rest of it.
+- The Loot Sense icon next to the clock is sharp now. It was drawn big and shrunk
+  by Windows, which made it blurry.
+
+**Trade limits**
+- After a restart, a trade restriction longer than an hour is kept in full. The app
+  cut it to one hour and could search into the rest of it.
+
+## 1.3.0 - 2026-12-21
+
+**Loot filter**
+- The Loot Sense filter now shows less the further you get:
+  - Acts 1-2: every white and blue item still shows, to gear up with.
+  - From act 3: plain white weapons and armour stop showing (blue and better
+    still do; white rings, amulets and belts still do).
+  - From tier 11 maps: single currency worth under 1ex hides (stacks worth more
+    still show), and ordinary rares get small and quiet. Copy one to price it.
+- Your build's gear can stand out: name its weapons and armour type in
+  filter_prefs.json (for example spears, sceptres, evasion). Its rares get a
+  cyan border and map icon, and its white and blue pieces stay on screen
+  through the whole campaign.
+
 ## 1.2.9 - 2026-12-12
 
 **Path of Exile 2 1.0**

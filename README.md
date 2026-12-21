@@ -9,11 +9,24 @@
   <a href="../../releases/latest"><b>Download the latest version</b></a>
   &nbsp;·&nbsp;
   <a href="https://ko-fi.com/jet777">Support it on Ko-fi</a>
+  &nbsp;·&nbsp;
+  <a href="https://discord.gg/UG6cBc8W6D">Join the Discord</a>
 </p>
 
 <p align="center">
   <img src="docs/main-window.png" width="840" alt="The Loot Sense window">
 </p>
+
+> **Still in beta.** Item prices in PoE2 depend on a lot: mods, rolls, bases, a thin or busy market. Loot Sense's
+> pricing gets better every update. Treat its price as a strong hint, not a promise, and check the trade site before
+> you sell something expensive cheap.
+>
+> **Trade limits.** Grinding Gear Games sets the trade site's search limits, and they're the same for every tool.
+> Loot Sense stays inside them and waits when they're full. It can't raise them, and if GGG tightens them, checks
+> just get slower.
+>
+> **Use at your own risk.** Like every price checker, Loot Sense isn't approved by Grinding Gear Games. It never
+> touches the game or its files.
 
 ## What it does
 
@@ -130,7 +143,8 @@ buy me a coffee - it keeps the updates coming.
 
 <a href="https://ko-fi.com/jet777"><img src="https://img.shields.io/badge/Ko--fi-Buy%20me%20a%20coffee-FF5E5B?logo=ko-fi&logoColor=white" alt="Support Loot Sense on Ko-fi"></a>
 
-Found a bug or have an idea? [Open an issue](../../issues/new/choose).
+Found a bug or have an idea? [Open an issue](../../issues/new/choose), or come say it on
+[my Discord](https://discord.gg/UG6cBc8W6D) (I'm @jeeettt777 there).
 
 ## License
 

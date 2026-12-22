@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/main-window.png" width="840" alt="The Loot Sense window">
+  <img src="docs/main-window.png" width="840" alt="The Loot Sense window: a ring worth 75 exalted, what was checked earlier today, and what to do with the items in your shop">
 </p>
 
 > **Still in beta.** Item prices in PoE2 depend on a lot: mods, rolls, bases, a thin or busy market. Loot Sense's
@@ -25,27 +25,41 @@
 > Loot Sense stays inside them and waits when they're full. It can't raise them, and if GGG tightens them, checks
 > just get slower.
 >
+> **My build is as good as I'm allowed to make it.** I'd love for it to read your character by itself, and I know how
+> I'd do it, but GGG takes no new apps for that right now. So you show it your gear with Ctrl+C, and your gems and
+> passives come from the build you save in Path of Building.
+>
 > **Use at your own risk.** Like every price checker, Loot Sense isn't approved by Grinding Gear Games. It never
-> touches the game or its files.
+> touches the game's program files or memory.
 
 ## What it does
 
-Loot Sense doesn't just look a price up - it tells you what to do with the item:
+Loot Sense doesn't just look a price up. It tells you what to do with the item:
 **vendor it**, **list it at this**, or **wait for that**, in the currency people
 actually trade it in.
 
-- **Prices items on Ctrl+C.** A small overlay shows what an item is worth right
-  in game: a quick-sale price, the price to list at, and a patient price, with
-  how sure it is. Junk just says **Vendor it**.
-- **Watches your shop.** It checks your trade listings and tells you what to
-  vendor, lower, raise or re-check.
+- **Prices items on Ctrl+C.** A small card shows what an item is worth right in
+  game: the price to list at, big, with a quick-sale and a patient price under it
+  and how sure it is. Junk just says **Vendor it**.
+- **Remembers what you checked.** Earlier today lists it in the window, newest
+  first.
+- **Watches your shop, if you want it to.** Turn shop watch on and it checks
+  your trade listings and tells you what to vendor, lower, raise or re-check, one
+  row per item.
 - **Keeps your loot filter up to date.** NeverSink's very strict filter with live
   prices on top, rebuilt every 30 minutes.
+- **Helps you follow a build.** Pick your guide in the My build tab and it says
+  what's still different on your character: gear, gems and passives. F3 shows it
+  in game, and it moves to the guide's next stage as you level.
 - **Knows currency.** Orbs, runes, essences and the like are priced at the
   in-game exchange rate.
 
 <p align="center">
-  <img src="docs/overlay.png" width="840" alt="The overlay: a rare wand priced in divines, and an item to vendor">
+  <img src="docs/overlay.png" width="840" alt="The card in game: a ring worth 75 exalted, and a body armour to vendor">
+</p>
+
+<p align="center">
+  <img src="docs/my-build.png" width="840" alt="The My build tab: which gear, gems and passives still differ from your guide">
 </p>
 
 ## Install
@@ -73,14 +87,24 @@ Loot Sense tells you when a new version is out.
 |---|---|
 | Hover an item, press **Ctrl+C** | The overlay prices it (it never takes focus from the game) |
 | Keep pressing Ctrl+C through your stash | Each new item replaces the last one |
+| Press **Ctrl+Alt+C** on an item | Says what changes if you wear it (once you've picked a build) |
+| **F3** | What's still different from your build: gear, gems, passives |
 | **Ctrl+Shift+L** | Shows or hides the overlay |
+| **F6** | Reloads the loot filter: types `/reloaditemfilter` in the game's chat for you |
 | Right-click the overlay | Hides it |
 | Drag the overlay | Moves it; it remembers where you put it |
 | Double-click the overlay | Opens the main window |
 
-**Your shop:** press Ctrl+C on two of your own listed items (ones with a
-price note). Loot Sense then finds your listings by itself and checks them
-regularly. The shop panel says whose shop it's watching.
+**Your shop:** shop watch is off until you press **Turn on** in the shop panel
+(or in Settings). Then press Ctrl+C on two of your own listed items (ones with a
+price note). Loot Sense finds your listings by itself and checks them every few
+minutes while it's open. The shop panel says whose shop it's watching.
+
+**My build:** download your guide's build file for the game's Build Planner (or
+copy its Path of Building code), open the **My build** tab and pick it. Then
+Ctrl+C each piece you wear and press **I'm wearing this**. For gems and passives,
+import your character in Path of Building, save it, and pick it in the tab.
+Nothing in this tab goes online.
 
 **Loot filter:** follow NeverSink's **4-Very-Strict** filter on pathofexile.com
 (Item Filters) first, then pick **LootSense-NeverSink** in the game's options.
@@ -91,9 +115,14 @@ Until then, **LootSense** works on its own. The files live in
 
 **Is it safe to use?**
 Loot Sense only reads your clipboard and the public trade site, the same way
-your browser does. It never touches the game's files or memory, never logs in
-to your account, and never lists, buys or sells anything. It stays inside the
-trade site's request limits.
+your browser does. It never touches the game's program files or memory, never
+logs in to your account, and never lists, buys or sells anything. It stays
+inside the trade site's request limits, and it only searches the trade site when
+you press a key or button, unless you turn shop watch on. Two things reach the game, and both are
+yours to use or skip: the loot filter files, and F6, which types one chat
+command (`/reloaditemfilter`) when you press it. The My build tab also reads
+files already on your PC: your guide, the build you saved in Path of Building
+and the game's log (for your level).
 
 **Why do some prices say "low confidence"?**
 The market for that item is thin or all over the place. Treat the number as a
@@ -130,7 +159,7 @@ of Exile item; anything else you copy is ignored.
 **How do I know my download is the real one?**
 Download only from this page. Each release lists a SHA-256 checksum: in
 PowerShell, `Get-FileHash` on the file you downloaded (for example
-`Get-FileHash LootSense-Setup-1.2.9.exe`) should print the same one.
+`Get-FileHash LootSense-Setup-1.6.0.exe`) should print the same one.
 
 **Is it free?**
 Yes, completely: no ads, no premium version, no account. If it saves you some
@@ -139,7 +168,7 @@ currency and you'd like to say thanks, there's a Ko-fi link below.
 ## Support
 
 Loot Sense is free and made in my spare time. If it's been useful, you can
-buy me a coffee - it keeps the updates coming.
+buy me a coffee. It keeps the updates coming.
 
 <a href="https://ko-fi.com/jet777"><img src="https://img.shields.io/badge/Ko--fi-Buy%20me%20a%20coffee-FF5E5B?logo=ko-fi&logoColor=white" alt="Support Loot Sense on Ko-fi"></a>
 

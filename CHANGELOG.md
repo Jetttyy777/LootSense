@@ -1,5 +1,89 @@
 # Changelog
 
+## 1.6.0 - 2026-12-22
+
+**Updating from 1.5.1? Read this one first:** shop watch is off now, so the app only searches the trade site when you
+press a key or button. Want the shop advice back? Press "Turn on" in the shop panel.
+
+### A new look
+- The whole window is new, and so is the card in game. The price is the biggest thing on both, with the quick-sale and
+  patient price under it.
+- **Earlier today:** the window keeps what you checked today, newest first.
+- **Your shop:** each piece of advice is one row: the item, why, and what to do. Listings that are priced right sit
+  under it in a short list.
+- The league, the search counter and checking an item you already copied moved into Settings.
+
+### My build: your guide next to your own character
+- A new "My build" tab at the top of the window. Pick the guide you follow, show it your character, and it says what's
+  still different: gear, gems and passives. It never picks a build for you and never says one is bad.
+- **Your guide:** any build file in the game's own Build Planner folder (guide sites have a download button for them),
+  or a Path of Building code. A guide with stages (Act 1, Act 2, endgame) follows your level by itself, or you pick
+  the stage.
+- **Your gear:** Ctrl+C a piece you wear and press "I'm wearing this" under the price. That's it.
+- **Your gems and passives:** import your character in Path of Building and save it there. Pick that build once, and
+  every save after that updates the tab.
+- **F3 in game** shows what's different without leaving the game: gear, then gems, then passives, then it closes. Gems
+  come with the uncut gem level they need, passives with how many points away they are.
+- **Ctrl+Alt+C on an item** says what changes if you put it on: what you gain, what you lose, and how many of the stats
+  your build wants it has. It uses no trade searches.
+- When you level into the next stage of your guide, the overlay tells you.
+- None of it goes online. It reads your guide, your saved build, the game's own log (for your level) and what you copy.
+
+I'd love for it to read your character straight from the game, and I know how I'd do it. GGG won't let me: they take no
+new apps for that right now. So this is the best I can do with what's allowed.
+
+The gem and passive names come from Path of Building Community's open data (MIT, David Gowor and everyone who works on
+it). Thank you!
+
+### Small fixes
+- The Settings button stays on screen in a small window.
+- An unidentified item says it's only the bare base's price, and to identify it first (it's free).
+
+### Also new if you had 1.5.1
+- The filter always shows a single Exalted Orb, and gives support gems worth thousands of exalts the look of their
+  real price. A typo in your own filter rules no longer breaks it.
+- "Vendor it" is never said just because nobody lists your item. You get a ~10ex price to start with.
+- F6 only types into the game itself, never into another window.
+- Copy one item, then another, then the first again: you get the right price every time.
+
+The rest is under 1.5.3 in the [full changelog](https://github.com/Jetttyy777/LootSense/blob/main/CHANGELOG.md).
+
+## 1.5.3 - 2026-12-22
+
+I went through the whole app looking for bugs. These are the ones worth knowing about.
+
+### Shop watch is off by default now
+- It checks your listings on the trade site every few minutes while the app is open. I turned it off, also if you're
+  updating, so the app only searches when you press a key or button. Want the shop advice back? Press "Turn on" in
+  the shop panel, or use the switch in Settings. Refresh still checks your shop once.
+
+### Loot filter
+- A single Exalted Orb could be hidden in tier 11+ maps, on and off with the Divine price. It always shows now.
+- Support gems worth thousands of exalts looked like a 10ex drop. They get the look of their real price.
+- An Audience with the King lights up like the 100ex+ drop it is, and huge piles of cheap bulk (hundreds of
+  Verisium) show in high maps instead of hiding.
+- A cheap item two price sites disagree on is no longer hidden.
+- Your own rules now go on top of LootSense-NeverSink too, not only LootSense. A typo, an open quote or an item name
+  the game doesn't know leaves the file out, and the app tells you which line it is.
+- A wrong name in your hide list no longer breaks LootSense-NeverSink.
+
+### Pricing
+- Uniques with several resistances (Ventor's Gamble) are compared on all of them together. A well-rolled one was
+  priced like the worst ones.
+- "Vendor it" is never said just because nobody lists your unique, or your +skills or extra-socket item, or because
+  the only listing is your own. You get a ~10ex price to start with, or your own ask back when only yours is up.
+  Magic items and crafting bases nobody lists get one too; they showed no price at all.
+- Gloves with a currency's name in their base (Runemastered Verisium Cuffs) get a price. They were read as currency.
+- "Open on trade site" opens the search your price came from. It could open a looser one with weaker items in it.
+- When the trade site drops the connection halfway, the check says so instead of pricing off what's left.
+
+### App
+- F6 only types into the game itself, never into a browser tab or folder named after it.
+- A card you closed stays closed while a check waits on the trade limit.
+- Copy one item, then another, then the first again: you get the first one's price, not the second's.
+- Checking a stranger's listing twice no longer makes the shop panel think their shop is yours.
+- The shop panel no longer turns "lower to 1 divine" into "drop it to 4 divines" once an item has been up for a week.
+
 ## 1.5.1 - 2026-12-21
 
 **Coming from 1.2.9? The big stuff since then:**

@@ -51,11 +51,18 @@ actually trade it in.
 - **Helps you follow a build.** Pick your guide in the My build tab and it says
   what's still different on your character: gear, gems and passives. F3 shows it
   in game, and it moves to the guide's next stage as you level.
+- **Reads your bag.** Press F5 with your bag open and every item gets a mark. Press
+  it with the mouse on an item and it says wear it, keep it, sell it, vendor it,
+  salvage it or identify it. It uses no trade searches.
 - **Knows currency.** Orbs, runes, essences and the like are priced at the
   in-game exchange rate.
 
 <p align="center">
   <img src="docs/overlay.png" width="840" alt="The card in game: a ring worth 75 exalted, and a body armour to vendor">
+</p>
+
+<p align="center">
+  <img src="docs/bag-reader.png" width="840" alt="A bag after F5: every item has a word on it, like wear, sell, scrap or a price">
 </p>
 
 <p align="center">
@@ -88,6 +95,8 @@ Loot Sense tells you when a new version is out.
 | Hover an item, press **Ctrl+C** | The overlay prices it (it never takes focus from the game) |
 | Keep pressing Ctrl+C through your stash | Each new item replaces the last one |
 | Press **Ctrl+Alt+C** on an item | Says what changes if you wear it (once you've picked a build) |
+| **F5** with your bag open | Marks what's in it. Hold Alt for the why, F5 off the items puts the marks away |
+| **F5** with the mouse on an item | Reads that item: wear it, sell it, keep it, vendor it, salvage it or identify it |
 | **F3** | What's still different from your build: gear, gems, passives |
 | **Ctrl+Shift+L** | Shows or hides the overlay |
 | **F6** | Reloads the loot filter: types `/reloaditemfilter` in the game's chat for you |
@@ -114,8 +123,9 @@ Until then, **LootSense** works on its own. The files live in
 ## FAQ
 
 **Is it safe to use?**
-Loot Sense only reads your clipboard and the public trade site, the same way
-your browser does. It never touches the game's program files or memory, never
+Loot Sense reads your clipboard, the public trade site (the same way your
+browser does) and, when you press F5, one picture of your screen. That picture
+is read on your PC and never saved or sent. It never touches the game's program files or memory, never
 logs in to your account, and never lists, buys or sells anything. It stays
 inside the trade site's request limits, and it only searches the trade site when
 you press a key or button, unless you turn shop watch on. Two things reach the game, and both are
@@ -123,6 +133,12 @@ yours to use or skip: the loot filter files, and F6, which types one chat
 command (`/reloaditemfilter`) when you press it. The My build tab also reads
 files already on your PC: your guide, the build you saved in Path of Building
 and the game's log (for your level).
+
+**Why do I have to press F5 every time?**
+GGG only allows a tool to look at the screen once per key press. It
+would be nicer if it kept up by itself, but I'm sticking to their rule. It reads
+the English game on your main screen, and you can change the key or turn it off in
+Settings.
 
 **Why do some prices say "low confidence"?**
 The market for that item is thin or all over the place. Treat the number as a

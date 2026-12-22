@@ -1,5 +1,41 @@
 # Changelog
 
+## 1.6.1 - 2026-12-22
+
+### New: the bag reader (F5)
+- **Open your bag and press F5:** every item in it gets one mark, however big it is, with a word on it: "wear", "keep", "sell" (to a vendor),
+  "scrap" (salvage it), "id" (identify it), or its price if it's worth listing.
+- **"F5" on an item** means it can't judge that one from its picture: put the mouse on it and press F5. That goes for red
+  squares too: red can mean it isn't identified, or that you don't have the level or stats for it yet, and both look the
+  same.
+- **Put the mouse on an item and press F5:** Loot Sense reads it and tells you what to do: wear it, sell it, keep it,
+  vendor it, salvage it or identify it. With a build picked in My build it's held against what you wear. The item's mark in the bag
+  changes to match.
+- Hold **Alt** to see why. Press F5 off the items to put the marks away. Alt-tab out and they're still there when you
+  come back.
+- It uses no trade searches, so press it as much as you like. A price shows only if you already checked that item with
+  Ctrl+C, or it's a currency item. For anything else worth a price it tells you to Ctrl+C it.
+- **Why do I have to press a key every time?** GGG only allows a tool to look at the screen once per key press. It
+  would be nicer if it kept up by itself, but I'm sticking to their rule.
+- Nothing it reads leaves your PC. Pick another key or turn it off in Settings.
+- It reads the English game on your main screen.
+
+### Fixes
+- The card in game is smaller and only as wide as its words. "Vendor it", "Salvage it" and "Identify it" were too big and
+  washed out: they have the stronger colours from before again.
+- "I'm wearing this" says "are your gloves" and "are your boots" now, not "is".
+- My build reads more guides right. I tried it with guides for all the classes:
+  - Stages called "Act 4 - 6", "Act 3, 4" or "level 22~40" cover all of those levels now.
+  - A stage made for one level ("Level 90") stays until the next one. It used to send you back to a much earlier stage.
+  - "Mid-Late Endgame" comes before "Late Endgame".
+  - A guide that doesn't name its ascendancy still knows its class.
+  - Break Endurance and heralds that come from a unique item were missing from the gem list.
+  - Some stats on gear read like broken sentences ("of damage as extra fire damage"). They're plain now.
+- Comparing a ring before you showed it any of yours said "No difference". It asks to see your rings now.
+- Comparing gear no longer says how many of the build's stats an item has when yours has just as many.
+- The line under a price says "one better than yours asks only 110 ex" now. "A better one" left you guessing: better
+  than what?
+
 ## 1.6.0 - 2026-12-22
 
 **Updating from 1.5.1? Read this one first:** shop watch is off now, so the app only searches the trade site when you

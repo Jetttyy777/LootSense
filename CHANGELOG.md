@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.6.2 - 2026-12-22
+
+- **Bag reader:** some bags with a flask in them couldn't be read at all, and F5 said there was nothing to read. They read now.
+- The card says "1 level to minion skills" now, not "1 levels".
+
 ## 1.6.1 - 2026-12-22
 
 ### New: the bag reader (F5)

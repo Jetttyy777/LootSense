@@ -13,9 +13,7 @@
   <a href="https://discord.gg/UG6cBc8W6D">Join the Discord</a>
 </p>
 
-<p align="center">
-  <img src="docs/main-window.png" width="840" alt="The Loot Sense window: a ring worth 75 exalted, what was checked earlier today, and what to do with the items in your shop">
-</p>
+https://github.com/user-attachments/assets/59468fd2-7dde-42bc-8620-3bc01c5aefd8
 
 > **Still in beta.** Item prices in PoE2 depend on a lot: mods, rolls, bases, a thin or busy market. Loot Sense's
 > pricing gets better every update. Treat its price as a strong hint, not a promise, and check the trade site before
@@ -58,16 +56,16 @@ actually trade it in.
   in-game exchange rate.
 
 <p align="center">
-  <img src="docs/overlay.png" width="840" alt="The card in game: a ring worth 75 exalted, and a body armour to vendor">
+  <img src="docs/main-window.png" width="840" alt="The Loot Sense window: a ring worth 75 exalted, what was checked earlier today, and what to do with the items in your shop">
 </p>
 
-<p align="center">
-  <img src="docs/bag-reader.png" width="840" alt="A bag after F5: every item has a word on it, like wear, sell, scrap or a price">
-</p>
+**Why isn't my stuff selling?** The shop panel, in 20 seconds:
 
-<p align="center">
-  <img src="docs/my-build.png" width="840" alt="The My build tab: which gear, gems and passives still differ from your guide">
-</p>
+https://github.com/user-attachments/assets/59742e1d-5ff0-4416-982a-fae196af8ae5
+
+**What's my build missing?** The My build tab, in 25 seconds:
+
+https://github.com/user-attachments/assets/ddbf73e8-f3a9-4c21-b07a-b04c3cfef8e8
 
 ## Install
 

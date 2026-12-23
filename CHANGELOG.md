@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.6.4 - 2026-12-23
+
+- **Weapons with only better ones on the same base:** a plain rare weapon no longer gets the price of the one far better weapon next to
+  it. A crossbow with 49% physical read 3 divine off one with 168%, while twenty other crossbows with its mods asked about 10 chaos.
+  Now those other crossbows set the price.
+- **New amulets from patch 1.0.1:** the filter that sits on top of NeverSink shows rare Enriched Crimson and Enriched Bloodstone Amulets in maps, even
+  before NeverSink's own filter knows them. The plain Loot Sense filter already did.
+- **Bag reader: high damage rolls are read right.** A ring with 40% increased Fire Damage was read as 4%, and big spell damage on amulets was
+  called a misread. It also knows the new numbers and the two new amulets from patch 1.0.1.
+
 ## 1.6.3 - 2026-12-23
 
 - **Uniques with + levels to skills:** one that rolled high is now compared with copies that have the same levels or more. A Fireflower

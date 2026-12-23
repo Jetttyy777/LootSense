@@ -1,5 +1,32 @@
 # Changelog
 
+## 1.6.3 - 2026-12-23
+
+- **Uniques with + levels to skills:** one that rolled high is now compared with copies that have the same levels or more. A Fireflower
+  with +4 to fire skills (the most it can roll) was priced off cheap +1 ones. If only a few with that level are for sale, those few are the
+  price. If there are none, it says what to start at and never tells you to vendor it.
+- **Loot filter: old finds don't stay lit forever.** A white base the filter lit up because it once checked at 10ex or more
+  stays only while a check from the last two weeks in your league says so. Some were still lit from last league's prices.
+
+### My build
+- **Weapon damage and armour count now.** A thin chest no longer beats a heavy one over 1 life. When I don't know your own
+  weapon's damage I ask you to Ctrl+C it first, instead of calling the new one better.
+- With two weapons, a new one is held against your off-hand too.
+- Something you already wear says "You're wearing it", and your guide's unique ring is safe on either hand.
+- F3 starts at your gear again after a compare card or a "new stage" card.
+- Guide stages named like "Step 2 - 20-45" are picked at the right level.
+
+### Bag reader
+- Sell an item and pick up another of the same kind: the new one no longer gets the old one's answer. Press F5 on it to read it.
+- With the game in a window it looks inside that window now, also after you move it or go back to full screen.
+- Pressing F5 with the bag closed no longer makes the next press fail.
+- A mod whose number it couldn't make out is looked at again, larger. If it still can't tell, it leaves that mod out instead of guessing.
+- A number that lost a digit (12% read as 2%) is often caught now, instead of being taken for a low roll.
+- A rare whose name didn't read keeps its real base: "Prismatic Ring", not "Prismatic Ring Ring".
+- Quest steps and people's names on the screen are no longer taken for items.
+- Words from another window next to the tooltip no longer end up in the item's name or mods.
+- If Windows' English text reader is missing it says so and where to add it, instead of "Nothing to read here".
+
 ## 1.6.2 - 2026-12-22
 
 - **Bag reader:** some bags with a flask in them couldn't be read at all, and F5 said there was nothing to read. They read now.

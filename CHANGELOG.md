@@ -1,5 +1,180 @@
 # Changelog
 
+## 1.7.0 - 2026-12-25
+
+### Prices
+- **Waystones are priced by what they give:** drop chance, item rarity, pack size and monsters, next to the tier. One that isn't worth
+  listing says "Run it" with its price, and tells you when three of them make one of the next tier.
+- **Djinn Barya and Inscribed Ultimatum get their real price.** Each is compared with keys of its own area level and number of trials. A
+  level 75 one said "vendor it" while it sells for 35 exalted or far more.
+- **Amulets with a passive on them** (like a Distorted Amulet) are priced by that passive, white ones too. Uniques that name a passive, a
+  keystone or a hero are compared with copies that name the same one.
+- **Every good mod is searched.** Some never were, like resistances on amulets or crit on gloves, foci and sceptres.
+- **Fewer wrong "vendor it".** One cheap listing or cheap corrupted copies are no longer enough, and something nobody else lists gets a start
+  price.
+- **Weapons:** strong elemental ones, ones with a life or resistance rune, and plain ones with only better weapons next to them get a fair
+  price now.
+- **White and blue weapons and armour with more than 20% quality** say to list them, not to salvage them. No currency makes one.
+
+### Speed and the trade site
+- **Copy items while one is being checked:** up to three wait in line and are checked one after the other.
+- **More room for your own searches** on the trade site while the app runs.
+- **When the trade site is down,** the app says so instead of only "No price".
+- A check the trade limit cut short is finished after a restart within 10 minutes.
+
+### Loot filter
+- **White bases show by what they are worth** in the plain Loot Sense filter: the ones people pay a lot for are loud, the ones nobody pays
+  for are quiet. White Heavy Belts and Utility Belts show in maps.
+- **Amulets with a passive on them** light up with a sound.
+- **Bases that sold for you** light up in the colour you sold: a gold item you sold no longer lights the white ones.
+- Mistakes in your own rules are caught before they go in.
+
+### Bag reader
+- **Big items are one item now,** not two or three pieces with a label each, and a full bag is read in about half the time.
+- **It works with the salvage bench open,** where the game draws most items grey.
+- **Fewer misreads:** shields are judged again, stacks and quality are read right, and uncut gems, currency and words on the screen are no
+  longer taken for gear.
+
+## 1.6.29
+
+- **Loot filter:** a gold item you sold no longer lights up the white and blue ones on the same base. Each sale counts for its own colour.
+
+## 1.6.28
+
+- **Bag reader:** words over an empty square ("Mana 821/821") are no longer taken for an item.
+
+## 1.6.27
+
+- **Bag reader:** uncut gems are no longer taken for gear.
+
+## 1.6.26
+
+- **A rare weapon with only two on its own base, both better than yours,** is priced like the cheaper ones on other bases, not like those two.
+
+## 1.6.24
+
+- **Bag reader:** a currency it has no picture of is no longer taken for gear.
+
+## 1.6.23
+
+- **A waystone that says "Run it" now shows its price too**: what others ask for one like it.
+
+## 1.6.21
+
+- **Bag reader:** the bag is read right as soon as the salvage bench opens, while its gold frames are still coming up.
+
+## 1.6.20
+
+- **A waystone not worth listing says "Run it"**, not "Vendor it", and when three of them make one of the next tier.
+- **Waystones you checked before the update get a new price** when you copy them again.
+
+## 1.6.19
+
+- **Waystones are priced by what they give:** drop chance, item rarity, pack size, monster rarity and monster effectiveness, next to the
+  tier. Before, only the tier counted. A waystone that is not corrupted is no longer compared with corrupted ones.
+
+## 1.6.18
+
+- Small fixes under the hood.
+
+## 1.6.17
+
+- **Your sales list:** an item that sold while the app was starting up keeps its value in exalted. Before, that value was missing.
+- **Bag reader:** the bag is also read right with the salvage bench open, where most items are grey. An item whose picture the game
+  hasn't drawn yet, just after you open the bag, is no longer read as loose squares.
+- **More sockets than an item can normally have:** the bag no longer says to salvage it, and traps count too.
+
+## 1.6.15
+
+- **White and blue weapons and armour with more than 20% quality are not salvage.** No currency makes one, so crafters pay for them. The
+  app says to list them and the filter shows them loud. Before, both said to salvage them.
+- **Filter:** white Heavy Belts and Utility Belts show at every item level in maps. People buy them to chance Headhunter and Mageblood.
+- **Filter:** white bases are shown by what they are worth. At item level 82 the ones people pay 90 exalted or more for are loud, and the
+  ones nobody pays for are quiet. Gold Rings and Gold Amulets show from item level 75.
+- **Bag reader:** armour, bows and shields that came out in pieces, each with its own label, are one item now, also right after you
+  identify them. Reading a full bag takes about half as long.
+
+## 1.6.11
+
+- **A strong elemental weapon** is no longer priced at 10 exalted when similar ones on other bases ask for divines.
+- **A clean item is not called "vendor it" because corrupted ones are cheap.** Corrupted copies still keep the price down when only one
+  clean one is listed.
+- **A unique with only two copies listed**, one of them at a silly price, is no longer priced at the silly one.
+- The price details say how many listings a price cap rests on.
+- **A check the trade limit cut short is still finished** when you close or update the app in the middle of it, if it is open again
+  within 10 minutes.
+- **One countdown** for the whole wait when a check's listings wait for the trade limit.
+- **More room for your own searches on the trade site** while the app runs. With many checks in a row, one can take a second longer.
+- The app says the trade site is down in more kinds of outage.
+
+## 1.6.10
+
+- **Bag reader:** a body armour with empty rune sockets, or a very dark robe, is one item again. It could be cut into two or three,
+  each with its own label.
+
+## 1.6.9
+
+- **Weapons with a life or resistance rune in them** are priced like any other weapon. The app looked for others with that same rune,
+  found next to none, and told you to list cheap ones at 10 exalted.
+
+## 1.6.8 - 2026-12-24
+
+- **Djinn Barya and Inscribed Ultimatum get their real price.** Each is now compared with keys of its own area level and number of trials.
+  A level 75 one was compared with every cheap low-level one, so it said "vendor it" when it sells for 35 exalted or far more.
+- **Every good mod on an item is searched.** Some never were: cold, fire and lightning resistance or energy shield on amulets, crit on
+  gloves, resistances and crit damage on foci, crit on sceptres, and chaos or spell physical damage anywhere. Such an item was compared
+  with plain ones and could say "vendor it". If nobody lists one with all its mods, it says to list it at about 10 exalted.
+- **Blue amulets with a passive on them** are priced by their own mod too, and the better of the two counts. A +3 skills one with a cheap
+  passive said "vendor it".
+- **One cheap listing is no longer enough for "vendor it".** It takes two under your line.
+- **Nothing like it listed is no reason to vendor it:** waystones of tier 11 and up, trial keys and jewels with two or more mods now say to
+  list them at about 10 exalted. Plain stuff still says vendor.
+- **Fewer empty prices:** an item listed only on other bases gets a start price instead of "copy it again in a minute".
+- **Charms and flasks with fewer charges per use** are compared with others that have it.
+- **Tablets:** the mod that gives rare monsters an extra modifier counts now. It was thrown out as a map danger.
+- **Amulets with Devastation or Strike True** are all found now. The trade site keeps each of those names twice, and only one was searched.
+- **Copy items while one is being checked:** up to three now wait in line and are checked one after the other. Only the last one was.
+- **More room left on the trade limits,** so a check and your own browsing on the trade site don't run into them together. On nights when
+  the trade site is slow, checks no longer wait for requests that were never counted there.
+- **No "vendor it" when the trade site's mod list didn't load** for an amulet with a passive on it.
+- **Loot filter:** amulets with a passive on them always show, whatever else hides that base. Mistakes in your own rules are caught before
+  they go in, and the plain filter tells you to press F6 in game to load it too.
+- **Shop panel:** it no longer says nothing needs doing before the currency rates are in.
+
+## 1.6.7 - 2026-12-24
+
+- **Amulets with passives on them get a real price.** A white or blue amulet that already has a passive on it (like a Distorted Amulet from
+  the Loathsome Mire) was priced like a plain one, so it said "vendor it" while others with the same passive asked 5-10 exalted. Each
+  passive is now looked up on its own and the better one sets the price.
+- **Uniques that name a passive, a keystone, a ring size or a hero** (From Nothing, Megalomaniac, the timeless jewels) are now compared with copies
+  that name the same one, not with every copy there is. If nobody sells one, it says so and never tells you to vendor it.
+- **Loot filter:** an amulet that drops with passives on it lights up blue with a sound and a beam, white ones too. Copy it to see what
+  its passive is worth.
+
+## 1.6.6 - 2026-12-24
+
+- **Better notes behind every price:** the app now writes down why each price came out the way it did, which listings it used or skipped,
+  and what a "vendor it" item was worth. The log also names what each trade search was for and what made a slow one slow. Prices stay the same.
+- **Checks that failed leave a note too,** so a price you never got can be looked into.
+- **Shop and sale records no longer lose a line** when two parts of the app save at the same moment.
+
+## 1.6.5 - 2026-12-23
+
+- **Trade site down for a patch:** a price check now stops after one try and tells you the site is down, instead of only "No price". The app waits
+  quietly and picks your shop up again by itself when the site is back.
+- **Filter line in the panel:** "hides N of M valuable finds" counts only finds from your league now. It was still counting last league's.
+- **Loot filter:** a white base an old wrong price had lit up (Ironhead Spear) no longer lights up.
+
+### Bag reader
+- **Shields are judged again.** Tower shields, crest shields and targes only got "keep it for later or trade it", and a price you had
+  already checked wasn't found.
+- **Rare items with a special letter in the name** (like Maelström) are no longer taken for plain white ones.
+- **Numbers no longer go missing** from an item's top lines, like quality or block chance.
+- **Stacks are read right:** 2/20 is no longer 2120, and a stack no longer gets the name of somebody standing behind it.
+- **Misreads:** an attack speed no weapon can have is caught now, and right numbers on charms, jewels, relics and some two-hand swords are
+  no longer called wrong.
+- A map on the atlas is no longer taken for an item, and reading an item is a little faster.
+
 ## 1.6.4 - 2026-12-23
 
 - **Weapons with only better ones on the same base:** a plain rare weapon no longer gets the price of the one far better weapon next to

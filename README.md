@@ -91,7 +91,7 @@ Loot Sense tells you when a new version is out.
 | In game | What happens |
 |---|---|
 | Hover an item, press **Ctrl+C** | The overlay prices it (it never takes focus from the game) |
-| Keep pressing Ctrl+C through your stash | Each new item replaces the last one |
+| Keep pressing Ctrl+C through your stash | Up to three items wait in line and get checked one after the other |
 | Press **Ctrl+Alt+C** on an item | Says what changes if you wear it (once you've picked a build) |
 | **F5** with your bag open | Marks what's in it. Hold Alt for the why, F5 off the items puts the marks away |
 | **F5** with the mouse on an item | Reads that item: wear it, sell it, keep it, vendor it, salvage it or identify it |
@@ -173,7 +173,7 @@ of Exile item; anything else you copy is ignored.
 **How do I know my download is the real one?**
 Download only from this page. Each release lists a SHA-256 checksum: in
 PowerShell, `Get-FileHash` on the file you downloaded (for example
-`Get-FileHash LootSense-Setup-1.6.0.exe`) should print the same one.
+`Get-FileHash LootSense-Setup-1.7.0.exe`) should print the same one.
 
 **Is it free?**
 Yes, completely: no ads, no premium version, no account. If it saves you some

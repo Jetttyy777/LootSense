@@ -1,5 +1,44 @@
 # Changelog
 
+## 1.7.2 - 2026-12-26
+
+Prices got a big clean-up, and checks are quicker.
+
+### Prices
+
+- **Currency, runes, essences and omens are priced by what people really paid** on the in-game Currency Exchange in the last two hours, in the orb they sell for: "11 Chaos" instead of "174 Exalted". When only a few were sold, the card says it's a rough price.
+- **Plain weapons aren't priced off far better ones any more.** When only better items are up on its base, the price goes under the cheapest better one that has been sitting unsold on other bases.
+- **No more dream prices on plain weapons.** My trap said 36 divine because only far better ones were up on its base, while traps just as good on other bases sat at 1 chaos. Now it says about 11 exalted and that it's a rough price.
+- **Fewer wrong "vendor it":** one cheap seller while the rest ask 10 exalted or more is no longer enough.
+- **Rings with less item rarity** (like some Ventor's Gambles) are compared with the right ones.
+- **When thousands of the same item are listed,** the price says it's a rough one and to look at the cheapest first.
+- **Your sales are picked up** when Steam or the game is on another drive, and one you repriced just before it sold is saved at the price it sold for.
+
+### Quicker checks
+
+- **Copy several items in a row** and each price stays on the card until the next one is ready. A small line says which item is being checked.
+- **Checks wait a lot less** when you do many in a row, and most currency checks don't use up your trade site limit any more.
+- **No internet, or the trade site is down?** The card says which one it is instead of only "No price", and rates come back within about a minute once you're online.
+
+### Loot filter
+
+- Currency goes by the same real trades, never more than an hour or two old.
+- **Plain white tablets show in maps again.** One orb makes them a real tablet.
+
+### Looking at your bag (F5)
+
+- **Catalysts** are never taken for an amulet any more (one was marked "sell").
+- **Tablets and waystones stacked in a column** are no longer marked as one big item.
+- **An amulet with a passive on it** says keep it and Ctrl+C it for a price, not "vendor it".
+- **An item you just moved to your stash** no longer leaves its mark in the bag.
+- **A number read with a digit missing** ("32%" for "132%") is noticed and read again.
+
+### Other
+
+- **My build** knows patch 1.0.1's passive tree.
+- **If your game isn't in English,** Ctrl+C tells you Loot Sense only reads the English game.
+- The how-to file explains finding your shop: turn shop watch on, then Ctrl+C two different listed items.
+
 ## 1.7.0 - 2026-12-25
 
 ### Prices

@@ -162,6 +162,8 @@ backups.
 - **pathofexile.com** (the trade site): the item you checked, to find what
   sells like it, and for your shop, your account name.
 - **poe.ninja** and **poe2scout**: currency and unique prices for your league.
+- **web.poecdn.com** (the game's own file server): what currency sold for on the
+  in-game exchange, once an hour.
 - **GitHub** (this page), to see if there's a new version (turn off *Tell me when a new
   version is out* in Settings to stop it).
 
@@ -173,7 +175,7 @@ of Exile item; anything else you copy is ignored.
 **How do I know my download is the real one?**
 Download only from this page. Each release lists a SHA-256 checksum: in
 PowerShell, `Get-FileHash` on the file you downloaded (for example
-`Get-FileHash LootSense-Setup-1.7.0.exe`) should print the same one.
+`Get-FileHash LootSense-Setup-1.7.2.exe`) should print the same one.
 
 **Is it free?**
 Yes, completely: no ads, no premium version, no account. If it saves you some

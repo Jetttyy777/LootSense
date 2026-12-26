@@ -8,6 +8,8 @@
   A price checker for <b>Path of Exile 2</b>: copy an item, see what it's worth.<br>
   <a href="../../releases/latest"><b>Download the latest version</b></a>
   &nbsp;·&nbsp;
+  <a href="https://jetttyy777.github.io/LootSense/"><b>Website</b></a>
+  &nbsp;·&nbsp;
   <a href="https://ko-fi.com/jet777">Support it on Ko-fi</a>
   &nbsp;·&nbsp;
   <a href="https://discord.gg/UG6cBc8W6D">Join the Discord</a>

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Loot Sense: free price checker for Path of Exile 2</title>
+<meta name="description" content="Free price checker for Path of Exile 2. Copy an item in game and it tells you to vendor it, or what to list it at.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#13161d">
+<link rel="canonical" href="https://jetttyy777.github.io/LootSense/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Loot Sense">
+<meta property="og:title" content="Loot Sense: free price checker for Path of Exile 2">
+<meta property="og:description" content="Copy an item in game and it tells you to vendor it, or what to list it at.">
+<meta property="og:url" content="https://jetttyy777.github.io/LootSense/">
+<meta property="og:image" content="https://jetttyy777.github.io/LootSense/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<noscript><style>.say{display:none!important}</style></noscript>
+<link rel="icon" href="img/logo.png">
+<style>
+:root{color-scheme:dark;--bg:#0d0f13;--surface:#15181e;--header:#13161d;--row:#1c2029;--btn:#222733;--btn-line:#363e4d;--field:#0f1218;--line:#2a303c;--text:#f0ece3;--dim:#adb3c1;--mute:#8990a0;--gold:#e2b659;--gold-b:#f3cf73;--green:#5fd39b;--amber:#f0b25c;--red:#f07f88;--blue:#8cc4e4;--rare:#f2e27a;
+--ui:"Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,Roboto,sans-serif;--show:"Segoe UI Variable Display","Segoe UI",system-ui,-apple-system,Roboto,sans-serif;--num:Bahnschrift,"DIN Alternate","Roboto Condensed","Segoe UI Semibold",sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.55 var(--ui);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,ol,ul,dl,dd{margin:0;padding:0}
+h1,h2{font-family:var(--show);font-weight:650;line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(38px,4.7vw,62px)}
+h2{font-size:clamp(28px,3.2vw,42px)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold-b);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:max(20px,env(safe-area-inset-left,0px))}
+
+header{position:sticky;top:0;z-index:5;background:var(--header);border-bottom:1px solid #1d212a}
+header .wrap{display:flex;align-items:center;gap:20px;height:68px}
+.brand{display:flex;align-items:center;gap:12px;font:650 20px var(--show);text-decoration:none;white-space:nowrap}
+.brand img{width:36px;height:36px}
+nav{display:flex;gap:4px;padding:4px;background:#0a0c10;border-radius:12px}
+nav a{padding:7px 16px;border-radius:9px;color:var(--dim);text-decoration:none;font-size:15px;white-space:nowrap}
+nav a:hover{background:var(--btn);color:var(--text)}
+.gold{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:12px;background:var(--gold);color:#1a1406;font:600 17px var(--ui);text-decoration:none;white-space:nowrap}
+.gold:hover{background:var(--gold-b)}
+header .gold{margin-left:auto;min-height:44px;padding:0 20px;font-size:15px}
+
+.hero{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:clamp(28px,4vw,60px);align-items:center;padding-block:clamp(32px,5vw,72px)}
+.hero p{color:var(--dim);font-size:19px;margin-top:22px;max-width:30em}
+.hero .get{margin-top:30px;display:flex;flex-wrap:wrap;gap:14px 20px;align-items:center}
+.small{color:var(--mute);font-size:15px}
+.hero .small{margin:0;font-size:15px}.hero .phone{display:none}
+
+.bag{position:relative;border-radius:14px;overflow:hidden;border:1px solid #2b2620;background:#0a0807}
+.bag>img{width:100%}
+.bag button{position:absolute;padding:0;border:0;background:none;cursor:pointer;border-radius:3px}
+.bag button img{width:100%;height:100%}
+.bag button::after{content:"";position:absolute;inset:1px;border-radius:3px;background:rgba(243,207,115,0);transition:background .12s}
+.bag button:hover::after{background:rgba(243,207,115,.1)}
+.bag button[aria-pressed=true]::after{background:rgba(243,207,115,.16);box-shadow:inset 0 0 0 2px var(--gold-b)}
+.say{margin-top:16px;display:flex;gap:26px;align-items:flex-start}
+.card{flex:0 1 440px;background:#15181e;border:1px solid var(--line);border-radius:16px;padding:18px 22px 20px;}
+.card.price{border:1.5px solid var(--gold-b);background:radial-gradient(120% 150% at 8% 20%,#5b4022 0,#33291f 45%,#1c1b1d 85%)}
+.card .top{display:flex;justify-content:space-between;gap:12px;align-items:center}
+.card .name{color:var(--rare);font-weight:600;font-size:18px}
+.sure{display:flex;gap:4px;align-items:center;color:var(--gold);font-size:15px;white-space:nowrap}
+.sure i{width:7px;height:14px;border-radius:4px;background:var(--gold)}.sure i.off{background:#3a404e;margin-right:5px}
+.card .big{font:600 32px/1.2 var(--show);margin-top:4px}
+.card .num{font:600 46px/1 var(--num);color:var(--gold-b);margin-top:8px}.card .num span{font:400 22px var(--ui);margin-left:8px}
+.wells{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.wells div{display:flex;justify-content:space-between;align-items:center;background:rgba(10,11,14,.62);border-radius:9px;padding:7px 14px;color:var(--dim);font-size:15px}
+.wells b{font:600 18px var(--num);color:var(--text)}
+.card .why{color:var(--dim);font-size:16px;margin-top:10px;line-height:1.45}
+.say .small{padding-top:8px;max-width:15em}
+
+.glow{background:radial-gradient(75% 95% at 22% 35%,#4a3419 0,#241c14 48%,var(--bg) 100%);border-block:1px solid #2a2219}
+.prices{padding-block:clamp(48px,6vw,92px);display:grid;gap:clamp(28px,3.6vw,48px)}
+.prices .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,60px);align-items:end}
+.prices .head p{color:#c9c3b6;font-size:18px;max-width:34em}
+.window{border-radius:16px;border:1px solid #3a3224;box-shadow:0 30px 70px rgba(0,0,0,.55)}
+
+.clip{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(26px,4vw,60px);align-items:center;padding-block:clamp(44px,5.5vw,84px)}
+.clip.flip{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);padding-top:0}
+.clip video{width:100%;aspect-ratio:16/9;border-radius:16px;border:1px solid var(--line);background:#000}
+.clip p{color:var(--dim);margin-top:18px;max-width:32em}
+
+.keys{background:var(--surface);border-block:1px solid var(--line)}
+.keys .wrap{padding-block:clamp(44px,5vw,76px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(26px,4vw,60px)}
+.keys h2+p{color:var(--dim);margin-top:16px;max-width:26em}
+.keys dl{display:grid}
+.keys dl div{display:grid;grid-template-columns:132px minmax(0,1fr);gap:20px;align-items:center;padding:15px 0;border-top:1px solid var(--line)}
+.keys dl div:first-child{border-top:0;padding-top:4px}
+kbd{display:inline-block;font:600 16px var(--ui);padding:6px 13px 8px;border-radius:9px;background:var(--btn);border:1px solid var(--btn-line);box-shadow:inset 0 -3px 0 #171b23;color:var(--text);white-space:nowrap}
+.keys dd{color:var(--dim)}
+
+.know{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(26px,4vw,60px);padding-block:clamp(48px,6vw,88px)}
+.know .lead{color:var(--dim);margin-top:16px;max-width:26em}
+details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:17px 0;font:600 18px var(--ui)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:9px;height:9px;margin-right:6px;border:solid var(--gold);border-width:0 2px 2px 0;transform:rotate(45deg)}
+details[open] summary::after{transform:rotate(-135deg)}
+details p{color:var(--dim);padding:0 40px 20px 0}
+
+.install{background:linear-gradient(#1b1813,#14130f);border-block:1px solid #2f281b}
+.install .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:center;padding-block:clamp(48px,6vw,88px)}
+.install ol{list-style:none;counter-reset:s;margin-top:26px;display:grid;gap:18px}
+.install li{counter-increment:s;display:grid;grid-template-columns:36px minmax(0,1fr);gap:16px;color:#c9c3b6}
+.install li::before{content:counter(s);font:600 19px/34px var(--num);text-align:center;height:36px;border-radius:10px;border:1px solid #5b4b2a;color:var(--gold-b)}
+.install b{color:var(--text);font-weight:600}
+.box{background:#0f1218;border:1px solid #3a3224;border-radius:18px;padding:clamp(22px,3vw,36px);text-align:center}
+.box img{width:84px;margin:0 auto 14px}.box h3{font:650 26px var(--show)}.box .gold{width:100%;margin:20px 0 14px}
+.box p+p{margin-top:6px}
+
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;padding-block:32px 44px;color:var(--mute);font-size:15px}
+footer a,.box .small a{display:inline-block;padding:10px 0}
+footer a{color:var(--dim)}footer a:hover{color:var(--gold-b)}
+footer p{flex-basis:100%;max-width:62em}
+
+@media(max-width:1000px){nav{display:none}.hero,.clip,.clip.flip,.keys .wrap,.know,.install .wrap,.prices .head{grid-template-columns:minmax(0,1fr)}.clip.flip>div{order:-1}.clip>video{order:1}.prices .head{align-items:start}}
+@media(max-width:600px){.say{flex-direction:column;align-items:stretch;gap:12px}.hero .phone{display:block}.card{flex:none}.say .small{padding:0;max-width:none}.keys dl div{grid-template-columns:112px minmax(0,1fr);gap:14px}.wells div{padding:7px 10px}details p{padding-right:0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="#top"><img src="img/logo.png" alt="">Loot Sense</a>
+  <nav aria-label="On this page"><a href="#prices">Prices</a><a href="#shop">Your shop</a><a href="#build">My build</a><a href="#questions">Questions</a></nav>
+  <a class="gold" href="#install">Download</a>
+</div></header>
+
+<main id="top">
+<section class="wrap hero">
+  <div>
+    <h1>Vendor it or list it? Press Ctrl+C.</h1>
+    <p>Loot Sense is a free price checker for Path of Exile 2. Copy an item in game and it tells you to vendor it, or what to list it at.</p>
+    <div class="get"><a class="gold" data-get href="https://github.com/Jetttyy777/LootSense/releases/latest">Download for Windows</a><p class="small">Free, no ads, no account</p><p class="small phone">It's a Windows app, so open this page on your PC to get it.</p></div>
+  </div>
+  <div>
+    <div class="bag" id="bag"><img src="img/bag.webp" width="1776" height="754" alt="A bag in Path of Exile 2 with eleven items, each one marked by Loot Sense"></div>
+    <div class="say"><div class="card" id="card" aria-live="polite"></div><p class="small">Click an item to see what the app says about it. I made up the items, but the answers come from the app.</p></div>
+  </div>
+</section>
+
+<section class="glow" id="prices"><div class="wrap prices">
+  <div class="head"><h2>One price to list at, and how sure it is</h2>
+  <p>It looks up what people ask for the same kind of item, then gives you one number. Under it there's a lower price for a quick sale and a higher one if you can wait. Junk just says vendor it.</p></div>
+  <picture><source media="(max-width:600px)" srcset="img/window-phone.webp" width="936" height="512"><img class="window" src="img/window.webp" width="1680" height="1312" loading="lazy" alt="The Loot Sense window: a ring worth 75 exalted, what was checked earlier today, and four things to do in the shop"></picture>
+</div></section>
+
+<section class="wrap clip" id="shop">
+  <video src="vid/shop5.mp4" poster="vid/shop5.jpg" muted loop playsinline controls preload="none" aria-label="The shop panel says to lower a belt from 2 divine to 1 divine"></video>
+  <div><h2>See which of your listings to change</h2><p>Turn on shop watch and it keeps an eye on your own listings. It tells you which ones to lower, raise or vendor, one line per item. You still change the price yourself in game.</p></div>
+</section>
+
+<section class="wrap clip flip" id="build">
+  <div><h2>Follow a guide and see what's left to get</h2><p>Pick your guide and show it your gear with Ctrl+C. It says what's still different, with gems and passives from your Path of Building save. F5 or Ctrl+Alt+C on a new item shows what you'd gain and lose.</p></div>
+  <video src="vid/build5.mp4" poster="vid/build5.jpg" muted loop playsinline controls preload="none" aria-label="The My build tab lists three pieces of gear to swap, then an amulet is checked and worn"></video>
+</section>
+
+<section class="keys"><div class="wrap">
+  <div><h2>The keys you'll use</h2><p>The card shows up over the game without pulling you out of it. You can drag it where you want.</p></div>
+  <dl>
+    <div><dt><kbd>Ctrl+C</kbd></dt><dd>Prices the item under your mouse. Up to three more can wait in line.</dd></div>
+    <div><dt><kbd>F5</kbd></dt><dd>Put your mouse on a piece of gear and press it: wear it, keep it, scrap it, identify it or sell it to the vendor. Press it off your items to see the marks on your whole bag. Uses no trade searches.</dd></div>
+    <div><dt><kbd>F3</kbd></dt><dd>Shows what your build still needs, right in the game. Pick your guide in the app first.</dd></div>
+    <div><dt><kbd>F6</kbd></dt><dd>Reloads your loot filter by typing the chat command for you. Loot Sense can also keep NeverSink's very strict filter updated with live prices, every 30 minutes.</dd></div>
+  </dl>
+</div></section>
+
+<section class="wrap know" id="questions">
+  <div><h2>Before you download</h2><p class="lead">No price checker is right 100% of the time. An item's worth depends on its mods, rolls, base and how busy the market is. I keep making it better, but treat a price as a strong hint, not a promise.</p></div>
+  <div>
+    <details open><summary>Is it safe to use?</summary><p>It reads what you copy, public prices, a few files on your PC for My build and shop watch and, when you press F5, one picture of your screen. The picture is never saved or sent. The item you check is looked up on the trade site. If you turn on shop watch, your account name goes there too, to find your listings. It never touches the game's program files or memory, never logs in to your account and never lists, buys or sells anything. Like every price checker, it isn't approved by Grinding Gear Games, so using it is at your own risk.</p></details>
+    <details><summary>Why does Windows show a warning?</summary><p>The installer isn't code-signed, because signing certificates cost money. Click More info, then Run anyway. Only download it from here or from my GitHub page, where every release lists its checksum.</p></details>
+    <details><summary>Why does it wait sometimes?</summary><p>The trade site only allows a few searches a minute, and that limit is the same for every tool. If you check a lot of items quickly, it waits and then carries on by itself.</p></details>
+    <details><summary>Does it work in my language?</summary><p>Only with the English game client for now. It's for Path of Exile 2 only, not Path of Exile 1.</p></details>
+    <details><summary>What does it cost?</summary><p>Nothing. No ads, no premium version, no account. If it saved you some currency and you want to say thanks, there's a Ko-fi link at the bottom.</p></details>
+  </div>
+</section>
+
+<section class="install" id="install"><div class="wrap">
+  <div><h2>Get it running</h2>
+  <ol><li><span><b>Download the setup and open it.</b> It installs without admin rights.</span></li>
+  <li><span><b>Windows may say it protected your PC.</b> Click More info, then Run anyway.</span></li>
+  <li><span><b>Hover an item in game and press Ctrl+C.</b> If you close the window, it keeps running next to the clock.</span></li></ol></div>
+  <div class="box"><img src="img/logo.png" alt=""><h3>Loot Sense</h3><p class="small" id="ver">For Windows</p>
+  <a class="gold" data-get href="https://github.com/Jetttyy777/LootSense/releases/latest">Download for Windows</a>
+  <p class="small"><a data-zip href="https://github.com/Jetttyy777/LootSense/releases/latest">Get the zip</a> if you'd rather not install it</p></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <a href="https://github.com/Jetttyy777/LootSense">GitHub</a><a href="https://discord.gg/UG6cBc8W6D">Discord</a><a href="https://ko-fi.com/jet777">Ko-fi</a><a href="https://github.com/Jetttyy777/LootSense/blob/main/CHANGELOG.md">What's new</a>
+  <p>I make Loot Sense in my spare time. It isn't made or approved by Grinding Gear Games. Path of Exile 2 and its art belong to them.</p>
+</div></footer>
+
+<script>
+{
+const items=[["0_0",0,[1.83,2.96,16.1,37.63],"Grim Peak","Salvage it","Quality or a socket: take it to the bench.","amber"],["2_0",0,[17.92,2.96,15.98,75.54],"Bleak Maul","Salvage it","Quality or a socket: take it to the bench.","amber"],["4_0",0,[33.9,2.96,16.1,56.45],"Rust Hide","Salvage it","Quality or a socket: take it to the bench.","amber"],["6_0",0,[50.0,2.96,16.1,56.45],"Mud Shroud","Vendor it","Weak mods. These almost never sell.","red"],["8_0",0,[66.1,2.96,15.98,75.54],"Corroded Longsword","Identify it","Its hidden mods decide the price.","amber"],["10_0",0,[82.08,2.96,7.99,37.63],"Skull Spiker Phantom Kris","List it at 11 exalted","2 like it ask 40 ex, but one better than yours asks only 13 ex. Priced under it.","price"],["0_2",0,[1.83,40.59,7.99,56.72],"Withered Wand","Identify it","Its hidden mods decide the price.","amber"],["1_2",0,[9.82,40.59,8.11,18.82],"Lapis Amulet","Identify it","Its hidden mods decide the price.","amber"],["10_2",0,[82.08,40.59,16.1,37.9],"Dusk Mask","Keep it","You gain 74 life, 38% fire res, 36% lightning res and 1 more. You lose 9% cold res.","blue"],["4_3",0,[33.9,59.41,16.1,37.9],"Ember Crown","Wear it","You gain 46 life, 22% cold res, 22% fire res.","green"],["6_4",0,[50.0,78.49,16.1,18.82],"Storm Cord","Keep it","You gain 5 life, 11% fire res, 31% lightning res and 1 more. You lose 30% cold res.","blue"]];
+const bag=document.getElementById('bag'),card=document.getElementById('card');
+const el=(t,c,s)=>{const e=document.createElement(t);if(c)e.className=c;if(s!=null)e.textContent=s;return e};
+const show=i=>{
+  const [,,,name,say,why,tone]=items[i];card.className='card'+(tone==='price'?' price':'');card.replaceChildren();
+  const top=el('div','top');top.append(el('span','name',name));card.append(top);
+  if(tone==='price'){
+    const s=el('span','sure');s.append(el('i'),el('i'),el('i','off'),'Medium');top.append(s);
+    const n=el('p','num','11');n.append(el('span','','Exalted'));const w=el('div','wells');
+    for(const [a,b] of [['Quick sale','9 ex'],['Patient','13 ex']]){const d=el('div','',a);d.append(el('b','',b));w.append(d)}
+    card.append(n,w);
+  }else{const b=el('p','big',say);b.style.color=`var(--${tone})`;card.append(b)}
+  card.append(el('p','why',why));
+  bag.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
+};
+items.forEach(([img,,box,name,say],i)=>{
+  const b=el('button');b.type='button';b.setAttribute('aria-label',`${name}: ${say}`);
+  ['left','top','width','height'].forEach((k,n)=>b.style[k]=box[n]+'%');
+  const m=el('img');m.src=`img/m_${img}.webp`;m.alt='';b.append(m);b.onclick=()=>show(i);bag.append(b);
+});
+const first=items.findIndex(x=>x[6]==='price'),say=card.parentNode,all=[...bag.querySelectorAll('button')];
+// room for the tallest answer, so the page doesn't jump when you click through the items
+const fit=()=>{const now=all.findIndex(b=>b.getAttribute('aria-pressed')==='true');say.style.minHeight='';let h=0;items.forEach((_,i)=>{show(i);h=Math.max(h,say.offsetHeight)});say.style.minHeight=h+'px';show(now<0?first:now)};
+fit();let wide=innerWidth;addEventListener('resize',()=>{if(innerWidth!==wide){wide=innerWidth;fit()}});
+
+// the clips play by themselves only while you look at them
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
+  const seen=new IntersectionObserver(es=>es.forEach(e=>{e.isIntersecting?e.target.play().catch(()=>{}):e.target.pause()}),{threshold:.5});
+  document.querySelectorAll('video').forEach(v=>seen.observe(v));
+}
+// the buttons go straight to the newest files; without an answer they open the releases page
+fetch('https://api.github.com/repos/Jetttyy777/LootSense/releases/latest').then(r=>r.ok?r.json():null).then(r=>{
+  if(!r||!/^v\d+(\.\d+){1,3}$/.test(r.tag_name))return;const v=r.tag_name.slice(1),has=n=>r.assets.some(a=>a.name===n),at=n=>`https://github.com/Jetttyy777/LootSense/releases/download/v${v}/${n}`;
+  const exe=`LootSense-Setup-${v}.exe`,zip=(r.assets.find(a=>/^[\w.-]+\.zip$/.test(a.name))||{}).name;
+  if(has(exe))document.querySelectorAll('[data-get]').forEach(a=>a.href=at(exe));
+  if(zip)document.querySelector('[data-zip]').href=at(zip);
+  document.getElementById('ver').textContent=`Version ${v}, for Windows`;
+}).catch(()=>{});
+}
+</script>
+</body>
+</html>

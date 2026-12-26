@@ -15,9 +15,8 @@
 
 https://github.com/user-attachments/assets/59468fd2-7dde-42bc-8620-3bc01c5aefd8
 
-> **Still in beta.** Item prices in PoE2 depend on a lot: mods, rolls, bases, a thin or busy market. Loot Sense's
-> pricing gets better every update. Treat its price as a strong hint, not a promise, and check the trade site before
-> you sell something expensive cheap.
+> **No price checker is right 100% of the time.** What an item's worth in PoE2 depends on a lot: mods, rolls, bases, a
+> thin or busy market. I keep making the pricing better, but treat it as a strong hint, not a promise.
 >
 > **Trade limits.** Grinding Gear Games sets the trade site's search limits, and they're the same for every tool.
 > Loot Sense stays inside them and waits when they're full. It can't raise them, and if GGG tightens them, checks

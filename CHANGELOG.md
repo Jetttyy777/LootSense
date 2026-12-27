@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.8.1 - 2026-12-28
+
+- **Your shop over the game.** The pin next to "Your shop" opens your to-do list in a small window that stays on top. Drag it, resize it, copy names and tick things off without leaving the game. The game can't be in Fullscreen for this, Windowed Fullscreen works.
+- **Copy an item's name from Your shop.** Every single item to do has a copy button. Paste it in the search box of your shop in game, and it shows you that item.
+- **Tick off what you did.** Click the check mark: it turns green and the row is crossed out, so you see what's left.
+- **Your own listing counts now.** If an item sat in your shop for a day and nobody bought it, checking it again never says more than you're already asking. My ring sat at 20 exalted for a day and the app still said 103.
+- **"Unsold for 2 days" is really 2 days.** The clock started over when you visited somebody's hideout, so "lower it" came a day late.
+- **White Gold Rings, Gold Amulets and Solar Amulets with a high item level** are only compared with other high level ones now. They got "vendor it" because low level ones go for 1 exalted.
+- **A price check and Your shop say the same.** When almost nobody sells something like yours, the check says "list it at 10 exalted; if it hasn't sold in a day, sell it to a vendor". Your shop also says why something should go to the vendor.
+- **Dear omens are priced in chaos when divines round too much away.** "129 Chaos" instead of "5 Divine" for one that sells at 5.7.
+- **Rings and amulets with a strong built-in stat** say "low confidence" when the app only found other bases to compare with, and a better one is up for less.
+- **Shorter waits.** The app sometimes counted its own request twice, and your next check waited longer than it had to. That happens less now. A check the trade limit cut short also gets finished later, like the app says.
+- **The price shows up in game first,** then in the app's window.
+- **Loot filter:** a base you sold only lights up when it sold for 20 exalted or more, and blue Gold Rings and Gold Amulets below item level 82 don't light up as worth money any more.
+- **Fixed:** Ventor's Gamble with reduced rarity was priced off the ones with increased rarity. "Clear list" could show an error box. Items you took down could count as sold. The bag reader got the rage and leech on two-hand swords wrong.
+
 ## 1.8.0 - 2026-12-27
 
 - **Loot Sense updates itself now.** Once a new version has been out for a day, it installs when you open the app. A small window shows how far it is, then the new version opens by itself. It works with the game running too, and your settings and history stay.

@@ -39,7 +39,8 @@ actually trade it in.
 
 - **Prices items on Ctrl+C.** A small card shows what an item is worth right in
   game: the price to list at, big, with a quick-sale and a patient price under it
-  and how sure it is. Junk just says **Vendor it**.
+  and how sure it is. Junk just says **Vendor it**. You can change the key
+  in Settings, and what counts as junk too (under 10 exalted until you do).
 - **Remembers what you checked.** Earlier today lists it in the window, newest
   first.
 - **Watches your shop, if you want it to.** Turn shop watch on and it checks
@@ -76,16 +77,20 @@ https://github.com/user-attachments/assets/ddbf73e8-f3a9-4c21-b07a-b04c3cfef8e8
 3. Loot Sense starts when setup finishes. Next time, find it in the Start menu
    or on your desktop.
 
-To update, run the new setup: it closes Loot Sense, updates it and keeps your
-settings.
+You only do this once. Once a new version has been out for a day, Loot Sense
+installs it when you open the app, and your settings stay. Don't want to wait?
+Click the gold arrow at the top. You can turn both off in Settings; without the
+arrow it doesn't update itself either.
+
+Coming from a version before 1.8.0, run the new setup once more by hand: it
+closes Loot Sense, updates it and keeps your settings.
 
 **Rather not install?** Download the **portable** zip instead, unzip it
-anywhere and double-click **Loot Sense.exe**.
+anywhere and double-click **Loot Sense.exe**. The zip doesn't update itself: the
+gold arrow opens the download page.
 
 Closing the window keeps Loot Sense running in the tray (next to the clock).
 Right-click the tray icon and choose **Exit** to quit.
-
-Loot Sense tells you when a new version is out.
 
 ## Using it
 
@@ -101,12 +106,18 @@ Loot Sense tells you when a new version is out.
 | **F6** | Reloads the loot filter: types `/reloaditemfilter` in the game's chat for you |
 | Right-click the overlay | Hides it |
 | Drag the overlay | Moves it; it remembers where you put it |
+| Click **open on trade site** on the overlay | Opens the search that price came from |
 | Double-click the overlay | Opens the main window |
+
+**Another key for price checks:** Settings, **Price check key**. Then one press
+of your key copies the item and prices it, and a plain Ctrl+C only copies.
 
 **Your shop:** shop watch is off until you press **Turn on** in the shop panel
 (or in Settings). Then press Ctrl+C on two of your own listed items (ones with a
 price note). Loot Sense finds your listings by itself and checks them every few
-minutes while it's open. The shop panel says whose shop it's watching.
+minutes while it's open. At the bottom of the shop panel you see whose shop it
+is. Wrong one? Press **Clear list**, then Ctrl+C on two of your own listed items
+again.
 
 **My build:** download your guide's build file for the game's Build Planner (or
 copy its Path of Building code), open the **My build** tab and pick it. Then
@@ -124,14 +135,16 @@ Until then, **LootSense** works on its own. The files live in
 **Is it safe to use?**
 Loot Sense reads your clipboard, the public trade site (the same way your
 browser does) and, when you press F5, one picture of your screen. That picture
-is read on your PC and never saved or sent. It never touches the game's program files or memory, never
-logs in to your account, and never lists, buys or sells anything. It stays
-inside the trade site's request limits, and it only searches the trade site when
-you press a key or button, unless you turn shop watch on. Two things reach the game, and both are
-yours to use or skip: the loot filter files, and F6, which types one chat
-command (`/reloaditemfilter`) when you press it. The My build tab also reads
-files already on your PC: your guide, the build you saved in Path of Building
-and the game's log (for your level).
+is read on your PC and never saved or sent. It never touches the game's program
+files or memory, never logs in to your account, and never lists, buys or sells
+anything. It stays inside the trade site's request limits, and it only searches
+the trade site when you press a key or button, unless you turn shop watch on.
+Three things reach the game, and all are yours to use or skip: the loot filter
+files; F6, which types one chat command (`/reloaditemfilter`) when you press it;
+and your own price check key, if you set one, which presses Ctrl+C once each
+time you press it. The My build tab also reads files already on your PC: your
+guide, the build you saved in Path of Building and the game's log (for your
+level).
 
 **Why do I have to press F5 every time?**
 GGG only allows a tool to look at the screen once per key press. It
@@ -165,8 +178,9 @@ backups.
 - **poe.ninja** and **poe2scout**: currency and unique prices for your league.
 - **web.poecdn.com** (the game's own file server): what currency sold for on the
   in-game exchange, once an hour.
-- **GitHub** (this page), to see if there's a new version (turn off *Tell me when a new
-  version is out* in Settings to stop it).
+- **GitHub** (this page), to see if there's a new version when you open the app and
+  every 4 hours, and to download it. Turn off *Tell me when a
+  new version is out* in Settings to stop it.
 
 Each request names the app and its version. Apart from your account name on
 the trade site, nothing about you or your PC is sent. No tracking, no ads, no
@@ -175,8 +189,10 @@ of Exile item; anything else you copy is ignored.
 
 **How do I know my download is the real one?**
 Download only from this page. Each release lists a SHA-256 checksum: in
-PowerShell, `Get-FileHash` on the file you downloaded (for example
-`Get-FileHash LootSense-Setup-1.7.2.exe`) should print the same one.
+PowerShell, `Get-FileHash` on the file you downloaded (for example `Get-FileHash
+LootSense-Setup-1.8.0.exe`) should print the same one. When Loot Sense updates
+itself, it checks that too, and that the setup is signed with my own key. If
+either is wrong, it doesn't run it.
 
 **Is it free?**
 Yes, completely: no ads, no premium version, no account. If it saves you some

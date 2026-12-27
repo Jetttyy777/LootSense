@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.8.0 - 2026-12-27
+
+- **Loot Sense updates itself now.** Once a new version has been out for a day, it installs when you open the app. A small window shows how far it is, then the new version opens by itself. It works with the game running too, and your settings and history stay.
+- **A gold arrow at the top** shows up when there's a new version. One click updates right away, you don't have to wait the day.
+- **Not now?** Press "Open without updating" and it won't try again for a day. Settings has two switches: one for updating by itself, one for the arrow.
+- **If an update goes wrong,** your old version comes back by itself, also after a power cut or when the new one keeps crashing. It only installs setups signed with my own key.
+- **You need to install this version by hand** one last time. The zip version doesn't update itself: there the arrow opens the download page.
+- **Pick your own price check key.** Settings, "Price check key". It's Ctrl+C until you change it. With your own key, one press copies the item in game and prices it, and a plain Ctrl+C only copies.
+- **Your shop drops what's no longer listed.** One player had 14 listings and 98 things to do: everything they had taken down stayed on the list for a long time. Now it's gone at the next check of your shop, or right away with Refresh.
+- **"Sold today" is honest.** Take a lot of listings down at once and they count as "gone", not as sold.
+- **Many cheap listings of a kind are one row.** "38 waystones, about 1 chance each" instead of 38 rows. And nothing under your vendor line asks to be copied again.
+- **Clear list** at the bottom of the shop panel forgets the saved list and whose shop it is. Press Ctrl+C on two of your own listed items and it finds your shop again. Your sales stay. Whose shop it is stands next to the button.
+- **If the trade site can't be reached for hours,** the shop panel says so instead of giving advice off an old list.
+- **Set your own vendor line.** Settings, "Say vendor it under": 10 exalted until you change it, 0 means never. Price checks and your shop go by it right away, the loot filter once you press F6 in game.
+- **"Open on trade site" on the in-game card.** One click opens the search that price came from.
+
 ## 1.7.2 - 2026-12-26
 
 Prices got a big clean-up, and checks are quicker.

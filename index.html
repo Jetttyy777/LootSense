@@ -81,6 +81,7 @@ header .gold{margin-left:auto;min-height:44px;padding:0 20px;font-size:15px}
 
 .clip{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(26px,4vw,60px);align-items:center;padding-block:clamp(44px,5.5vw,84px)}
 .clip.flip{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);padding-top:0}
+.clip.flip+.clip{padding-top:0}
 .clip video{width:100%;aspect-ratio:16/9;border-radius:16px;border:1px solid var(--line);background:#000}
 .clip p{color:var(--dim);margin-top:18px;max-width:32em}
 
@@ -117,7 +118,7 @@ footer a,.box .small a{display:inline-block;padding:10px 0}
 footer a{color:var(--dim)}footer a:hover{color:var(--gold-b)}
 footer p{flex-basis:100%;max-width:62em}
 
-@media(max-width:1000px){nav{display:none}.hero,.clip,.clip.flip,.keys .wrap,.know,.install .wrap,.prices .head{grid-template-columns:minmax(0,1fr)}.clip.flip>div{order:-1}.clip>video{order:1}.prices .head{align-items:start}}
+@media(max-width:1000px){nav{display:none}.hero,.clip,.clip.flip,.keys .wrap,.know,.install .wrap,.prices .head{grid-template-columns:minmax(0,1fr)}.clip.flip>div{order:-1}.clip>video,.clip>img,.clip>picture{order:1}.prices .head{align-items:start}}
 @media(max-width:600px){.say{flex-direction:column;align-items:stretch;gap:12px}.hero .phone{display:block}.card{flex:none}.say .small{padding:0;max-width:none}.keys dl div{grid-template-columns:112px minmax(0,1fr);gap:14px}.wells div{padding:7px 10px}details p{padding-right:0}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
 </style>
@@ -125,7 +126,7 @@ footer p{flex-basis:100%;max-width:62em}
 <body>
 <header><div class="wrap">
   <a class="brand" href="#top"><img src="img/logo.png" alt="">Loot Sense</a>
-  <nav aria-label="On this page"><a href="#prices">Prices</a><a href="#shop">Your shop</a><a href="#build">My build</a><a href="#questions">Questions</a></nav>
+  <nav aria-label="On this page"><a href="#prices">Prices</a><a href="#shop">Your shop</a><a href="#build">My build</a><a href="#filter">Loot filter</a><a href="#questions">Questions</a></nav>
   <a class="gold" href="#install">Download</a>
 </div></header>
 
@@ -145,7 +146,7 @@ footer p{flex-basis:100%;max-width:62em}
 <section class="glow" id="prices"><div class="wrap prices">
   <div class="head"><h2>One price to list at, and how sure it is</h2>
   <p>It looks up what people ask for the same kind of item, then gives you one number. Under it there's a lower price for a quick sale and a higher one if you can wait. Junk just says vendor it.</p></div>
-  <picture><source media="(max-width:600px)" srcset="img/window-phone.webp" width="936" height="512"><img class="window" src="img/window.webp" width="1680" height="1312" loading="lazy" alt="The Loot Sense window: a ring worth 75 exalted, what was checked earlier today, and four things to do in the shop"></picture>
+  <picture><source media="(max-width:600px)" srcset="img/window-phone.webp" width="936" height="512"><img class="window" src="img/window.webp" width="1680" height="1312" loading="lazy" alt="The Loot Sense window: a ring worth 75 exalted, what was checked earlier today, and three things to do in the shop"></picture>
 </div></section>
 
 <section class="wrap clip" id="shop">
@@ -158,20 +159,25 @@ footer p{flex-basis:100%;max-width:62em}
   <video src="vid/build5.mp4" poster="vid/build5.jpg" muted loop playsinline controls preload="none" aria-label="The My build tab lists three pieces of gear to swap, then an amulet is checked and worn"></video>
 </section>
 
+<section class="wrap clip" id="filter">
+  <img class="window" src="img/filter.webp" width="1440" height="968" loading="lazy" alt="The Loot filter tab: a road from act 1 to maps, and example drops that show what the filter hides">
+  <div><h2>Makes your loot filter</h2><p>Pick how much junk you still want to see, look at it before you save, and it follows you from act 1 to maps.</p></div>
+</section>
+
 <section class="keys"><div class="wrap">
-  <div><h2>The keys you'll use</h2><p>The card shows up over the game without pulling you out of it. You can drag it where you want.</p></div>
+  <div><h2>The keys you'll use</h2><p>The card shows up over the game without pulling you out of it. You can drag it where you want. Nothing shows? Set the game to Windowed Fullscreen.</p></div>
   <dl>
     <div><dt><kbd>Ctrl+C</kbd></dt><dd>Prices the item under your mouse. Up to three more can wait in line.</dd></div>
     <div><dt><kbd>F5</kbd></dt><dd>Put your mouse on a piece of gear and press it: wear it, keep it, scrap it, identify it or sell it to the vendor. Press it off your items to see the marks on your whole bag. Uses no trade searches.</dd></div>
     <div><dt><kbd>F3</kbd></dt><dd>Shows what your build still needs, right in the game. Pick your guide in the app first.</dd></div>
-    <div><dt><kbd>F6</kbd></dt><dd>Reloads your loot filter by typing the chat command for you. Loot Sense can also keep NeverSink's very strict filter updated with live prices, every 30 minutes.</dd></div>
+    <div><dt><kbd>F6</kbd></dt><dd>Reloads your loot filter by typing the chat command for you, so close the chat first. The first time, pick LootSense in the game: Options &gt; Game &gt; Item Filter. Loot Sense makes that filter for you, with live prices updated every 30 minutes.</dd></div>
   </dl>
 </div></section>
 
 <section class="wrap know" id="questions">
   <div><h2>Before you download</h2><p class="lead">No price checker is right 100% of the time. An item's worth depends on its mods, rolls, base and how busy the market is. I keep making it better, but treat a price as a strong hint, not a promise.</p></div>
   <div>
-    <details open><summary>Is it safe to use?</summary><p>It reads what you copy, public prices, a few files on your PC for My build and shop watch and, when you press F5, one picture of your screen. The picture is never saved or sent. The item you check is looked up on the trade site. If you turn on shop watch, your account name goes there too, to find your listings. It never touches the game's program files or memory, never logs in to your account and never lists, buys or sells anything. Like every price checker, it isn't approved by Grinding Gear Games, so using it is at your own risk.</p></details>
+    <details open><summary>Is it safe to use?</summary><p>It reads what you copy, public prices, a few files on your PC for My build, the loot filter and your shop and, when you press F5, one picture of your screen. The picture is never saved or sent. The item you check is looked up on the trade site. If you turn on shop watch or press Refresh, your account name goes there too, to find your listings. If you say yes to sharing, or press Wrong price? or Send my logs once, I get your price checks, how your shop does or the app's logs, without account names. Sharing is off until you say yes. The logs also say your Windows version, screen scaling, game language, some app settings and when the app was running. It goes to my own server under a random number and is gone after 60 days. You can turn it off and delete it in Settings. It never touches the game's program files or memory, never logs in to your account and never lists, buys or sells anything. Like every price checker, it isn't approved by Grinding Gear Games, so using it is at your own risk.</p></details>
     <details><summary>How is it different from Exiled Exchange 2 or Sidekick?</summary><p>For gear, they show you similar items for sale and you pick a price from those. Loot Sense gives you one answer: vendor it, or list it at this much. If you'd rather compare listings yourself, use one of those.</p></details>
     <details><summary>Why does Windows show a warning?</summary><p>The installer isn't code-signed, because signing certificates cost money. Click More info, then Run anyway. Only download it from here or from my GitHub page, where every release lists its checksum.</p></details>
     <details><summary>Why does it wait sometimes?</summary><p>The trade site only allows a few searches a minute, and that limit is the same for every tool. If you check a lot of items quickly, it waits and then carries on by itself.</p></details>

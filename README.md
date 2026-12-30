@@ -54,6 +54,9 @@ actually trade it in.
 - **Reads your bag.** Press F5 with your bag open and every item gets a mark. Press
   it with the mouse on an item and it says wear it, keep it, sell it, vendor it,
   salvage it or identify it. It uses no trade searches.
+- **Looks at your waystones.** Press F7 on one and it says run it, careful or skip
+  it. Click the mods you can't run and it remembers them. No trade searches here
+  either.
 - **Knows currency.** Orbs, runes, essences and the like are priced at the
   in-game exchange rate.
 
@@ -101,6 +104,7 @@ Right-click the tray icon and choose **Exit** to quit.
 | Press **Ctrl+Alt+C** on an item | Says what changes if you wear it (once you've picked a build) |
 | **F5** with your bag open | Marks what's in it. Hold Alt for the why, F5 off the items puts the marks away |
 | **F5** with the mouse on an item | Reads that item: wear it, sell it, keep it, vendor it, salvage it or identify it |
+| **F7** with the mouse on a waystone | Run it, careful or skip it, with its loot and mods. Click a mod you can't run and it remembers |
 | **F3** | What's still different from your build: gear, gems, passives |
 | **Ctrl+Shift+L** | Shows or hides the overlay |
 | **F6**, with the chat closed | Reloads the loot filter: types `/reloaditemfilter` in the game's chat for you |
@@ -125,11 +129,12 @@ of your key copies the item and prices it, and a plain Ctrl+C only copies.
 2. Press Ctrl+C on two different items you have listed, so Loot Sense knows
    which shop is yours. Pick ones with a price note that are among the cheapest
    of their kind.
-3. The trade site doesn't show the app your whole shop, so press Ctrl+C on your
-   other items too.
+3. The trade site doesn't show the app your whole shop, so press Ctrl+C once on
+   your other listed items too.
 
-If the app finds an item on the trade site, it's in the list a few minutes
-later. Just listed it? Wait about 15 minutes before you press Ctrl+C.
+From then on new ones come by themselves: when the app says to list an item and you
+do it soon, it's in the list, mostly within half an hour. Something missing? Press
+Ctrl+C on it in your shop.
 
 While Loot Sense is open, it keeps checking the items in the list, a few at a
 time. The bottom of the shop panel says whose shop it is. Wrong one? Press
@@ -159,10 +164,10 @@ is read on your PC and never saved or sent. It never touches the game's program
 files or memory, never logs in to your account, and never lists, buys or sells
 anything. It stays inside the trade site's request limits, and it only searches
 the trade site when you press a key or button, unless you turn shop watch on.
-Three things reach the game, and all are yours to use or skip: the loot filter
+Four things reach the game, and all are yours to use or skip: the loot filter
 files; F6, which types one chat command (`/reloaditemfilter`) when you press it;
-and your own price check key, if you set one, which presses Ctrl+C once each
-time you press it. The My build and Loot filter tabs also read files already on your
+F7 for waystones, and your own price check key if you set one, which each press
+Ctrl+C once when you press them. The My build and Loot filter tabs also read files already on your
 PC: your guide and the build you saved in Path of Building. The app reads the end of
 the game's log on your PC too, for three things: your level-ups, the area you're in
 and the shop's "Sold it!" lines for your own sales. The log itself is never sent. If
@@ -228,7 +233,7 @@ in Settings sends the last 3 days of logs and how your shop does.
 **How do I know my download is the real one?**
 Download only from this page. Each release lists a SHA-256 checksum: in
 PowerShell, `Get-FileHash` on the file you downloaded (for example `Get-FileHash
-LootSense-Setup-1.9.0.exe`) should print the same one. When Loot Sense updates
+LootSense-Setup-1.12.4.exe`) should print the same one. When Loot Sense updates
 itself, it checks that too, and that the setup is signed with my own key. If
 either is wrong, it doesn't run it.
 

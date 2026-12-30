@@ -1,5 +1,26 @@
 # Changelog
 
+## 1.12.4 - 2026-12-31
+
+### New: is this waystone worth running?
+- **Press F7 with the mouse on a waystone** and the card says **Run it**, **Careful** or **Skip it**, with its loot and its mods. It never searches the trade site, so it doesn't use up your searches. (Thanks to Romerski for the idea!)
+- **Click "can't run it" on a mod** and every waystone with it says "Skip it" from then on. "Fine" takes it back.
+- **If your build is in My build, it also guesses which mods could be bad for you.** That part is rough, so a guess only says "Careful".
+- Want another key, or none? Settings, "Waystone key".
+
+### Your shop finds new listings by itself again
+- **Check an item with Ctrl+C, list it soon after, and it shows up in Your shop,** mostly within half an hour. The trade site doesn't show the app your whole shop any more, so the app looks for your item by its exact rolls. Refresh looks right away.
+- Shop watch has to be on, and the app has to know which shop is yours.
+- It works for items the app told you to list. Listed something else, or much later? Press Ctrl+C on it in your shop, like before.
+
+### Prices
+- **"Try 3 div first, and lower it if nobody buys":** when one cheap listing holds a price down and everything else like it asks far more, the card says so now. The price itself stays the careful one.
+- One listing is no longer called both the one to beat and a slip.
+
+### Fewer searches, less waiting
+- **The app saves up earlier.** Once you've used 40% of the searches the trade site allows in 6 hours, the second search of a check only goes out when it's needed.
+- **Junk rares often need just one search then.** If the first search already says to vendor the item and it's worth under 5 exalted, the check ends there. If you set your own vendor line, it goes by that.
+
 ## 1.9.0 - 2026-12-30
 
 ### Gear prices work again

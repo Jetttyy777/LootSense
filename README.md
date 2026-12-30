@@ -233,7 +233,7 @@ in Settings sends the last 3 days of logs and how your shop does.
 **How do I know my download is the real one?**
 Download only from this page. Each release lists a SHA-256 checksum: in
 PowerShell, `Get-FileHash` on the file you downloaded (for example `Get-FileHash
-LootSense-Setup-1.12.4.exe`) should print the same one. When Loot Sense updates
+LootSense-Setup-1.9.1.exe`) should print the same one. When Loot Sense updates
 itself, it checks that too, and that the setup is signed with my own key. If
 either is wrong, it doesn't run it.
 

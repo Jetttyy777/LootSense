@@ -21,8 +21,8 @@ https://github.com/user-attachments/assets/59468fd2-7dde-42bc-8620-3bc01c5aefd8
 > thin or busy market. I keep making the pricing better, but treat it as a strong hint, not a promise.
 >
 > **Trade limits.** Grinding Gear Games sets the trade site's search limits, and they're the same for every tool.
-> Loot Sense stays inside them and waits when they're full. It can't raise them, and if GGG tightens them, checks
-> just get slower.
+> Loot Sense stays inside them and waits when they're full. It can't raise them, and when they change,
+> checks can get slower or stop working.
 >
 > **My build is as good as I'm allowed to make it.** I'd love for it to read your character by itself, and I know how
 > I'd do it, but GGG takes no new apps for that right now. So you show it your gear with Ctrl+C, and your gems and
@@ -44,10 +44,10 @@ actually trade it in.
 - **Remembers what you checked.** Earlier today lists it in the window, newest
   first.
 - **Watches your shop, if you want it to.** Turn shop watch on and it checks
-  your trade listings and tells you what to vendor, lower, raise or re-check, one
+  the listings it knows and tells you what to vendor, lower, raise or re-check, one
   row per item.
-- **Keeps your loot filter up to date.** NeverSink's very strict filter with live
-  prices on top, rebuilt every 30 minutes.
+- **Makes your loot filter.** Pick how much junk you still want to see, and look
+  at it before you save. Live prices are built in and updated every 30 minutes.
 - **Helps you follow a build.** Pick your guide in the My build tab and it says
   what's still different on your character: gear, gems and passives. F3 shows it
   in game, and it moves to the guide's next stage as you level.
@@ -103,21 +103,37 @@ Right-click the tray icon and choose **Exit** to quit.
 | **F5** with the mouse on an item | Reads that item: wear it, sell it, keep it, vendor it, salvage it or identify it |
 | **F3** | What's still different from your build: gear, gems, passives |
 | **Ctrl+Shift+L** | Shows or hides the overlay |
-| **F6** | Reloads the loot filter: types `/reloaditemfilter` in the game's chat for you |
+| **F6**, with the chat closed | Reloads the loot filter: types `/reloaditemfilter` in the game's chat for you |
 | Right-click the overlay | Hides it |
 | Drag the overlay | Moves it; it remembers where you put it |
 | Click **open on trade site** on the overlay | Opens the search that price came from |
 | Double-click the overlay | Opens the main window |
 
+**Nothing shows in game?** Set the game to Windowed Fullscreen.
+
+**Another language?** Loot Sense only reads the English game: set the game to
+English in its options.
+
+**Not in Conquerors of Wraeclast?** Pick your league in Settings.
+
 **Another key for price checks:** Settings, **Price check key**. Then one press
 of your key copies the item and prices it, and a plain Ctrl+C only copies.
 
-**Your shop:** shop watch is off until you press **Turn on** in the shop panel
-(or in Settings). Then press Ctrl+C on two of your own listed items (ones with a
-price note). Loot Sense finds your listings by itself and checks them every few
-minutes while it's open. At the bottom of the shop panel you see whose shop it
-is. Wrong one? Press **Clear list**, then Ctrl+C on two of your own listed items
-again.
+**Your shop:** shop watch is off until you turn it on.
+
+1. Press **Turn on** in the shop panel, or use the switch in Settings.
+2. Press Ctrl+C on two different items you have listed, so Loot Sense knows
+   which shop is yours. Pick ones with a price note that are among the cheapest
+   of their kind.
+3. The trade site doesn't show the app your whole shop, so press Ctrl+C on your
+   other items too.
+
+If the app finds an item on the trade site, it's in the list a few minutes
+later. Just listed it? Wait about 15 minutes before you press Ctrl+C.
+
+While Loot Sense is open, it keeps checking the items in the list, a few at a
+time. The bottom of the shop panel says whose shop it is. Wrong one? Press
+**Clear list** and start again at step 2.
 
 **My build:** download your guide's build file for the game's Build Planner (or
 copy its Path of Building code), open the **My build** tab and pick it. Then
@@ -125,10 +141,14 @@ Ctrl+C each piece you wear and press **I'm wearing this**. For gems and passives
 import your character in Path of Building, save it, and pick it in the tab.
 Nothing in this tab goes online.
 
-**Loot filter:** follow NeverSink's **4-Very-Strict** filter on pathofexile.com
-(Item Filters) first, then pick **LootSense-NeverSink** in the game's options.
-Until then, **LootSense** works on its own. The files live in
-`Documents\My Games\Path of Exile 2`.
+**Loot filter:** set it up in the **Loot filter** tab and save it. The first time,
+pick **LootSense** in the game: Options > Game > Item Filter. After that, press
+**F6** in game with the chat closed.
+
+By itself it shows less with every act, and less again as your map tiers go up.
+Or pick one for all your maps: Fresh, Normal, Strict or Only money. The files live
+in `Documents\My Games\Path of Exile 2`. Already following NeverSink's
+**4-Very-Strict** on pathofexile.com? Then **LootSense-NeverSink** works too.
 
 ## FAQ
 
@@ -142,9 +162,11 @@ the trade site when you press a key or button, unless you turn shop watch on.
 Three things reach the game, and all are yours to use or skip: the loot filter
 files; F6, which types one chat command (`/reloaditemfilter`) when you press it;
 and your own price check key, if you set one, which presses Ctrl+C once each
-time you press it. The My build tab also reads files already on your PC: your
-guide, the build you saved in Path of Building and the game's log (for your
-level).
+time you press it. The My build and Loot filter tabs also read files already on your
+PC: your guide and the build you saved in Path of Building. The app reads the end of
+the game's log on your PC too, for three things: your level-ups, the area you're in
+and the shop's "Sold it!" lines for your own sales. The log itself is never sent. If
+you share logs, the app may also look up the game's language in its settings file.
 
 **Why do I have to press F5 every time?**
 GGG only allows a tool to look at the screen once per key press. It
@@ -173,24 +195,40 @@ settings; to remove everything, also delete the `.loot_sense` folder and any
 backups.
 
 **What does it connect to?**
-- **pathofexile.com** (the trade site): the item you checked, to find what
-  sells like it, and for your shop, your account name.
+- **pathofexile2.com** and **pathofexile.com** (the trade site): the item you
+  checked, to find what sells like it, and your account name, for your shop.
 - **poe.ninja** and **poe2scout**: currency and unique prices for your league.
 - **web.poecdn.com** (the game's own file server): what currency sold for on the
   in-game exchange, once an hour.
 - **GitHub** (this page), to see if there's a new version when you open the app and
   every 4 hours, and to download it. Turn off *Tell me when a
   new version is out* in Settings to stop it.
+- **My own server** (loot-sense-share.jetlabs.workers.dev): your price checks, how
+  your shop does and the app's logs, only if you said yes to sharing or when you
+  press **Wrong price?** or **Send my logs once**. **Delete what I sent** goes
+  there too.
 
-Each request names the app and its version. Apart from your account name on
-the trade site, nothing about you or your PC is sent. No tracking, no ads, no
-accounts. It only looks at copied text that is a Path
+Each request names the app and its version. Apart from your account name on the
+trade site and what you choose to share with me, nothing about you or your PC is
+sent. No ads, no accounts. It only looks at copied text that is a Path
 of Exile item; anything else you copy is ignored.
+
+**Do you get anything from my PC?**
+Only if you say yes. Loot Sense asks once if you want to help me fix wrong prices
+and bugs. If you do, I get your price checks, how your shop does and the app's
+logs. The logs also say when the app was running, how busy your PC was in a freeze
+and if the game was in front, your Windows version, screen scaling, game language
+and some of the app's settings. No account names, no chat,
+no screenshots. It's all under a random number and gone after 60 days. In Settings
+you can see everything that's sent, turn it off and delete what you sent. With
+sharing off, only two buttons send me something, and only when you press them:
+**Wrong price?** on a price card sends that one check, and **Send my logs once**
+in Settings sends the last 3 days of logs and how your shop does.
 
 **How do I know my download is the real one?**
 Download only from this page. Each release lists a SHA-256 checksum: in
 PowerShell, `Get-FileHash` on the file you downloaded (for example `Get-FileHash
-LootSense-Setup-1.8.1.exe`) should print the same one. When Loot Sense updates
+LootSense-Setup-1.9.0.exe`) should print the same one. When Loot Sense updates
 itself, it checks that too, and that the setup is signed with my own key. If
 either is wrong, it doesn't run it.
 

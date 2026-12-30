@@ -15,6 +15,11 @@ body:
       description: For a wrong price, hover the item in game, press Ctrl+C and paste it here.
       render: text
   - type: input
+    id: logs
+    attributes:
+      label: Code from "Send my logs once"
+      description: Did you press it in Settings? Put the code it gave you here, so I find your logs. You can leave this empty.
+  - type: input
     id: version
     attributes:
       label: Loot Sense version

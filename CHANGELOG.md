@@ -1,5 +1,55 @@
 # Changelog
 
+## 1.9.0 - 2026-12-30
+
+### Gear prices work again
+- **On December 30 the trade site started refusing bigger searches from anyone who isn't logged in, and the app isn't.** Almost every gear check was too big, so older versions can't price gear any more. This version uses the trade site's new address for Path of Exile 2, which still takes the bigger searches.
+
+### New: the Loot filter tab
+- **Make your own loot filter.** Pick how much junk you still want to see, and look at it before you save: the tab shows example drops in your filter's colours, with a crossed-out eye on the hidden ones. Live prices are built in.
+- **It follows your character.** From act 1 to 6 it shows a little less each act, and in maps it gets stricter as your map tiers go up. Or pick Fresh, Normal, Strict or Only money yourself, and all your maps stay on that.
+- **Your build lights up.** Load your build in My build, and its weapons, its armour and the gems you need next stand out in the campaign.
+- **Hide what you don't care about in maps:** blue gear, normal golds, cheap uniques, or uniques under a price you choose.
+- **Save it, then press F6 in game with the chat closed.** It's there right away. First time? Pick LootSense once in the game: Options > Game > Item Filter.
+- **Already use my filter?** It switches to this by itself after the update. Early maps can show more than before, and from tier 11 it hides more: cheap uniques, plain white rings, amulets and belts, white gear with sockets, and low waystones once you're in tier 15. Want the cheap uniques back? Turn that off in the tab. Want less in early maps? Pick Strict.
+
+### Prices
+- **Gear with a special mod is priced by that mod.** If nobody sells one like yours, the app says so and gives you a price to start at instead of "vendor it".
+- **Tablets are compared with the same type, the same mod and about as many uses left.** If one is worth rolling first, the check says which orbs to use. Cheap ones say use it, or put 3 of the same type in the Forgemaster's Bench.
+- **Your shop says "run it" for cheap waystones too,** not "vendor it". Check a white tier 15 one with Ctrl+C and it says sell it, because people craft on them.
+- **More good rolls count:** spell damage, damage gained as extra damage, extra arrows and bolts, maximum resistances, sceptre Spirit and more.
+- **Armour is compared with armour as good as yours,** at the same quality.
+- **One odd listing doesn't make or break a price any more.** A single bait far under everyone else is left out, and one corrupted copy never decides the price of clean gear.
+- **"No price" says why:** the trade site turned the app away, gave an error, took too long, or didn't know the league.
+
+### Help me fix wrong prices, if you want
+- **The app asks you once if you want to share your price checks and logs with me.** It's off unless you say yes. No account names, no chat, no screenshots, and Settings shows you everything that's sent.
+- **Price looks wrong?** Press **send it to me** next to "Wrong price?" on the card and I get that one check, also with sharing off.
+
+### Your shop
+- **The trade site doesn't show the app your whole shop any more,** also since December 30. The app still checks the items it already knows. Listed something new? Wait about 15 minutes, then press Ctrl+C on it in your shop. If the app finds it on the trade site, it's added a few minutes later. That works best if yours is one of the cheapest.
+- **The window doesn't hang any more** after a check of your shop, even with 200 items in it.
+- **A used tablet and a fresh one** with the same mod are two different items now.
+- **It sticks to its advice** and says when it isn't sure. When currency rates move, your prices move along.
+
+### Looking at your bag (F5)
+- **It reads much better on 1080p and smaller screens,** and says what went wrong when it can't read something.
+- **On screens with display scaling** (125%, 150%, most laptops) the marks sit on your items now.
+- **Fewer wrong "vendor it" marks:** not on a blue with one good roll, gear with a special mod, or something you're selling.
+- **On Linux** it can't read items yet, and now it says so. Ctrl+C works there as before.
+
+### My build
+- **F5 never says "Wear it" for a weapon your build can't use,** or when you'd lose damage for it.
+- **Spirit skills say uncut spirit gem,** and each of your characters keeps its own gear.
+
+### Fixed
+- What you switch off stays off, also when another program was using the settings file.
+- Windows open whole on small screens, and a price card low on the screen moves up.
+- F6 and Ctrl+Shift+L work with any keyboard language.
+- F5 and F3 don't hold up your keyboard while the app is busy.
+- When the trade site makes you wait, the app says how long it really takes.
+- Copying two items one after the other: both get checked.
+
 ## 1.8.1 - 2026-12-28
 
 - **Your shop over the game.** The pin next to "Your shop" opens your to-do list in a small window that stays on top. Drag it, resize it, copy names and tick things off without leaving the game. The game can't be in Fullscreen for this, Windowed Fullscreen works.

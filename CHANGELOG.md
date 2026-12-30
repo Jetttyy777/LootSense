@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.12.4 - 2026-12-31
+## 1.12.4 - 2026-12-30
 
 ### New: is this waystone worth running?
 - **Press F7 with the mouse on a waystone** and the card says **Run it**, **Careful** or **Skip it**, with its loot and its mods. It never searches the trade site, so it doesn't use up your searches. (Thanks to Romerski for the idea!)

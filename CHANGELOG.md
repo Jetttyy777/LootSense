@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.9.2 - 2026-12-31
+
+### New: what the Expedition pillar rewards are worth
+- **Open the Runeshape Combinations book at a pillar and press F5.** The rewards get their prices next to them, times how many you get, and the best one is marked in gold. It never uses your trade searches. Press F5 again or click and the prices go away. (Thanks to Romerski for the idea!)
+- "Rough" means only a few were sold lately, or none. When the app can't trust a price at all, there's no number.
+- A random unique has no price, it only says it's a gamble. When something without a price could still be worth more, the marked reward says "best with a price".
+
+### Prices
+- **Well rolled uniques are priced right.** The app looked at the cheapest copies, and those are often the badly rolled ones, so a nearly perfect one could say "vendor it" while ones like it were listed for 20 ex and up. Now it looks for copies that rolled about as well as yours. (Thanks to the player who pressed "Wrong price?" on a Goregirdle!)
+- When it can't find enough that rolled as well, the card says so and never tells you to vendor it.
+- If shop watch is on, the app prices your listings again after the update, so some of the advice can change.
+
+### Smaller things
+- The waystone card goes away sooner: after 5 seconds when it says "Run it", after 8 when it says "Careful" or "Skip it". Put your mouse on it to keep it a bit longer.
+- Settings now says at the bottom that Loot Sense isn't affiliated with or endorsed by Grinding Gear Games.
+
 ## 1.9.1 - 2026-12-30
 
 ### New: is this waystone worth running?

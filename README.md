@@ -5,7 +5,8 @@
 <h1 align="center">Loot Sense</h1>
 
 <p align="center">
-  A price checker for <b>Path of Exile 2</b>: copy an item, see what it's worth.<br>
+  <b>Press Ctrl+C on an item in Path of Exile 2 and see what it's worth.</b><br>
+  Free, no ads, no account.<br>
   <a href="../../releases/latest"><b>Download the latest version</b></a>
   &nbsp;·&nbsp;
   <a href="https://jetttyy777.github.io/LootSense/"><b>Website</b></a>
@@ -15,7 +16,61 @@
   <a href="https://discord.gg/UG6cBc8W6D">Join the Discord</a>
 </p>
 
-https://github.com/user-attachments/assets/59468fd2-7dde-42bc-8620-3bc01c5aefd8
+https://github.com/user-attachments/assets/805a24fa-ae59-4c73-bbb0-6411c754db89
+
+## What it does
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/tile-price.jpg" alt="A price card over the game: a ring worth 75 exalted, and an armour that says vendor it"><br>
+      <b>Ctrl+C: what it's worth</b><br>
+      The price to list at, a quick one and a patient one, and how sure it is. Junk just says vendor it.
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/tile-shop.jpg" alt="The shop panel: lower a belt to 1 divine, raise a ring to 7 chaos, lower a ring to 30 exalted"><br>
+      <b>Your shop: what to change</b><br>
+      Turn it on and it says which of your listings to lower, raise or vendor.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/tile-bag.jpg" alt="A bag with a mark on every item: keep, sell, scrap, wear, identify or a price"><br>
+      <b>F5: your whole bag</b><br>
+      Every item gets a mark. Press it on one item and it says wear it, keep it, sell it or vendor it.
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/tile-pillars.jpg" alt="The Runeshape Combinations book with a price next to every reward and the best one in gold"><br>
+      <b>F5: Expedition pillars</b><br>
+      What the rewards in the book are worth, times how many you get, with the best one marked.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/tile-waystone.jpg" alt="A tier 15 waystone, and the card next to it that says skip it"><br>
+      <b>F7: is this waystone worth it?</b><br>
+      See its loot and mods. Mark the mods you can't run, and waystones with them say skip it from then on.
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/tile-filter.jpg" alt="The Loot filter tab: a road from act 1 to maps, and example drops that show what is hidden"><br>
+      <b>Your loot filter</b><br>
+      Pick how much junk you still want to see. Live prices are built in and updated every 30 minutes.
+    </td>
+  </tr>
+</table>
+
+It also prices orbs, runes and essences at the in-game exchange rate, and helps you follow a build: pick your guide and it
+says what's still different on your character. F3 shows that in game.
+
+**What's my build missing?** In 25 seconds:
+
+https://github.com/user-attachments/assets/ddbf73e8-f3a9-4c21-b07a-b04c3cfef8e8
+
+**Why isn't my stuff selling?** In 20 seconds:
+
+https://github.com/user-attachments/assets/59742e1d-5ff0-4416-982a-fae196af8ae5
+
+## Before you download
 
 > **No price checker is right 100% of the time.** What an item's worth in PoE2 depends on a lot: mods, rolls, bases, a
 > thin or busy market. I keep making the pricing better, but treat it as a strong hint, not a promise.
@@ -31,47 +86,6 @@ https://github.com/user-attachments/assets/59468fd2-7dde-42bc-8620-3bc01c5aefd8
 > **Use at your own risk.** Like every price checker, Loot Sense isn't approved by Grinding Gear Games. It never
 > touches the game's program files or memory.
 
-## What it does
-
-Loot Sense doesn't just look a price up. It tells you what to do with the item:
-**vendor it**, **list it at this**, or **wait for that**, in the currency people
-actually trade it in.
-
-- **Prices items on Ctrl+C.** A small card shows what an item is worth right in
-  game: the price to list at, big, with a quick-sale and a patient price under it
-  and how sure it is. Junk just says **Vendor it**. You can change the key
-  in Settings, and what counts as junk too (under 10 exalted until you do).
-- **Remembers what you checked.** Earlier today lists it in the window, newest
-  first.
-- **Watches your shop, if you want it to.** Turn shop watch on and it checks
-  the listings it knows and tells you what to vendor, lower, raise or re-check, one
-  row per item.
-- **Makes your loot filter.** Pick how much junk you still want to see, and look
-  at it before you save. Live prices are built in and updated every 30 minutes.
-- **Helps you follow a build.** Pick your guide in the My build tab and it says
-  what's still different on your character: gear, gems and passives. F3 shows it
-  in game, and it moves to the guide's next stage as you level.
-- **Reads your bag.** Press F5 with your bag open and every item gets a mark. Press
-  it with the mouse on an item and it says wear it, keep it, sell it, vendor it,
-  salvage it or identify it. It uses no trade searches.
-- **Looks at your waystones.** Press F7 on one and it says run it, careful or skip
-  it. Click the mods you can't run and it remembers them. No trade searches here
-  either.
-- **Knows currency.** Orbs, runes, essences and the like are priced at the
-  in-game exchange rate.
-
-<p align="center">
-  <img src="docs/main-window.png" width="840" alt="The Loot Sense window: a ring worth 75 exalted, what was checked earlier today, and what to do with the items in your shop">
-</p>
-
-**Why isn't my stuff selling?** The shop panel, in 20 seconds:
-
-https://github.com/user-attachments/assets/59742e1d-5ff0-4416-982a-fae196af8ae5
-
-**What's my build missing?** The My build tab, in 25 seconds:
-
-https://github.com/user-attachments/assets/ddbf73e8-f3a9-4c21-b07a-b04c3cfef8e8
-
 ## Install
 
 1. Download **LootSense-Setup** from **[Releases](../../releases/latest)** and run it.
@@ -79,6 +93,9 @@ https://github.com/user-attachments/assets/ddbf73e8-f3a9-4c21-b07a-b04c3cfef8e8
    (Loot Sense isn't code-signed: signing certificates cost money).
 3. Loot Sense starts when setup finishes. Next time, find it in the Start menu
    or on your desktop.
+
+<details>
+<summary><b>Updates, the portable version and closing it</b></summary>
 
 You only do this once. Once a new version has been out for a day, Loot Sense
 installs it when you open the app, and your settings stay. Don't want to wait?
@@ -95,23 +112,9 @@ gold arrow opens the download page.
 Closing the window keeps Loot Sense running in the tray (next to the clock).
 Right-click the tray icon and choose **Exit** to quit.
 
-## Using it
+</details>
 
-| In game | What happens |
-|---|---|
-| Hover an item, press **Ctrl+C** | The overlay prices it (it never takes focus from the game) |
-| Keep pressing Ctrl+C through your stash | Up to three items wait in line and get checked one after the other |
-| Press **Ctrl+Alt+C** on an item | Says what changes if you wear it (once you've picked a build) |
-| **F5** with your bag open | Marks what's in it. Hold Alt for the why, F5 off the items puts the marks away |
-| **F5** with the mouse on an item | Reads that item: wear it, sell it, keep it, vendor it, salvage it or identify it |
-| **F7** with the mouse on a waystone | Run it, careful or skip it, with its loot and mods. Click a mod you can't run and it remembers |
-| **F3** | What's still different from your build: gear, gems, passives |
-| **Ctrl+Shift+L** | Shows or hides the overlay |
-| **F6**, with the chat closed | Reloads the loot filter: types `/reloaditemfilter` in the game's chat for you |
-| Right-click the overlay | Hides it |
-| Drag the overlay | Moves it; it remembers where you put it |
-| Click **open on trade site** on the overlay | Opens the search that price came from |
-| Double-click the overlay | Opens the main window |
+## Using it
 
 **Nothing shows in game?** Set the game to Windowed Fullscreen.
 
@@ -123,7 +126,32 @@ English in its options.
 **Another key for price checks:** Settings, **Price check key**. Then one press
 of your key copies the item and prices it, and a plain Ctrl+C only copies.
 
-**Your shop:** shop watch is off until you turn it on.
+<details>
+<summary><b>All keys</b></summary>
+
+| In game | What happens |
+|---|---|
+| Hover an item, press **Ctrl+C** | The overlay prices it (it never takes focus from the game) |
+| Keep pressing Ctrl+C through your stash | Up to three items wait in line and get checked one after the other |
+| Press **Ctrl+Alt+C** on an item | Says what changes if you wear it (once you've picked a build) |
+| **F5** with your bag open | Marks what's in it. Hold Alt for the why, F5 off the items puts the marks away |
+| **F5** with an Expedition pillar's book open | Shows what the rewards are worth and marks the best one. F5 again or a click puts the prices away |
+| **F5** with the mouse on an item | Reads that item: wear it, sell it, keep it, vendor it, salvage it or identify it |
+| **F7** with the mouse on a waystone | Run it, careful or skip it, with its loot and mods. Click a mod you can't run and it remembers |
+| **F3** | What's still different from your build: gear, gems, passives |
+| **Ctrl+Shift+L** | Shows or hides the overlay |
+| **F6**, with the chat closed | Reloads the loot filter: types `/reloaditemfilter` in the game's chat for you |
+| Right-click the overlay | Hides it |
+| Drag the overlay | Moves it; it remembers where you put it |
+| Click **open on trade site** on the overlay | Opens the search that price came from |
+| Double-click the overlay | Opens the main window |
+
+</details>
+
+<details>
+<summary><b>Set up your shop</b></summary>
+
+Shop watch is off until you turn it on.
 
 1. Press **Turn on** in the shop panel, or use the switch in Settings.
 2. Press Ctrl+C on two different items you have listed, so Loot Sense knows
@@ -140,13 +168,23 @@ While Loot Sense is open, it keeps checking the items in the list, a few at a
 time. The bottom of the shop panel says whose shop it is. Wrong one? Press
 **Clear list** and start again at step 2.
 
-**My build:** download your guide's build file for the game's Build Planner (or
+</details>
+
+<details>
+<summary><b>Set up My build</b></summary>
+
+Download your guide's build file for the game's Build Planner (or
 copy its Path of Building code), open the **My build** tab and pick it. Then
 Ctrl+C each piece you wear and press **I'm wearing this**. For gems and passives,
 import your character in Path of Building, save it, and pick it in the tab.
 Nothing in this tab goes online.
 
-**Loot filter:** set it up in the **Loot filter** tab and save it. The first time,
+</details>
+
+<details>
+<summary><b>Set up the loot filter</b></summary>
+
+Set it up in the **Loot filter** tab and save it. The first time,
 pick **LootSense** in the game: Options > Game > Item Filter. After that, press
 **F6** in game with the chat closed.
 
@@ -155,9 +193,13 @@ Or pick one for all your maps: Fresh, Normal, Strict or Only money. The files li
 in `Documents\My Games\Path of Exile 2`. Already following NeverSink's
 **4-Very-Strict** on pathofexile.com? Then **LootSense-NeverSink** works too.
 
-## FAQ
+</details>
 
-**Is it safe to use?**
+## Questions
+
+<details>
+<summary><b>Is it safe to use?</b></summary>
+
 Loot Sense reads your clipboard, the public trade site (the same way your
 browser does) and, when you press F5, one picture of your screen. That picture
 is read on your PC and never saved or sent. It never touches the game's program
@@ -173,24 +215,44 @@ the game's log on your PC too, for three things: your level-ups, the area you're
 and the shop's "Sold it!" lines for your own sales. The log itself is never sent. If
 you share logs, the app may also look up the game's language in its settings file.
 
-**Why do I have to press F5 every time?**
+</details>
+
+<details>
+<summary><b>Why do I have to press F5 every time?</b></summary>
+
 GGG only allows a tool to look at the screen once per key press. It
 would be nicer if it kept up by itself, but I'm sticking to their rule. It reads
 the English game on your main screen, and you can change the key or turn it off in
 Settings.
 
-**Why do some prices say "low confidence"?**
+</details>
+
+<details>
+<summary><b>Why do some prices say "low confidence"?</b></summary>
+
 The market for that item is thin or all over the place. Treat the number as a
 range and have a look on the trade site before selling cheap.
 
-**It says I hit the trade limit.**
+</details>
+
+<details>
+<summary><b>It says I hit the trade limit.</b></summary>
+
 The trade site allows only a few searches a minute. Checking lots of items
 quickly fills that up; Loot Sense waits it out and carries on.
 
-**Does it work with Path of Exile 1?**
+</details>
+
+<details>
+<summary><b>Does it work with Path of Exile 1?</b></summary>
+
 No, Path of Exile 2 only.
 
-**Where are my settings? How do I uninstall?**
+</details>
+
+<details>
+<summary><b>Where are my settings? How do I uninstall?</b></summary>
+
 Everything Loot Sense remembers is in `C:\Users\<you>\.loot_sense`. If you
 turn on the daily backup in Settings, the last 7 copies are also kept in
 `OneDrive\LootSense backups` (or `Documents\LootSense backups`). To uninstall,
@@ -199,7 +261,11 @@ go to Windows **Settings → Apps → Installed apps → Loot Sense → Uninstal
 settings; to remove everything, also delete the `.loot_sense` folder and any
 backups.
 
-**What does it connect to?**
+</details>
+
+<details>
+<summary><b>What does it connect to?</b></summary>
+
 - **pathofexile2.com** and **pathofexile.com** (the trade site): the item you
   checked, to find what sells like it, and your account name, for your shop.
 - **poe.ninja** and **poe2scout**: currency and unique prices for your league.
@@ -218,7 +284,11 @@ trade site and what you choose to share with me, nothing about you or your PC is
 sent. No ads, no accounts. It only looks at copied text that is a Path
 of Exile item; anything else you copy is ignored.
 
-**Do you get anything from my PC?**
+</details>
+
+<details>
+<summary><b>Do you get anything from my PC?</b></summary>
+
 Only if you say yes. Loot Sense asks once if you want to help me fix wrong prices
 and bugs. If you do, I get your price checks, how your shop does and the app's
 logs. The logs also say when the app was running, how busy your PC was in a freeze
@@ -230,16 +300,26 @@ sharing off, only two buttons send me something, and only when you press them:
 **Wrong price?** on a price card sends that one check, and **Send my logs once**
 in Settings sends the last 3 days of logs and how your shop does.
 
-**How do I know my download is the real one?**
+</details>
+
+<details>
+<summary><b>How do I know my download is the real one?</b></summary>
+
 Download only from this page. Each release lists a SHA-256 checksum: in
 PowerShell, `Get-FileHash` on the file you downloaded (for example `Get-FileHash
-LootSense-Setup-1.9.1.exe`) should print the same one. When Loot Sense updates
+LootSense-Setup-1.9.2.exe`) should print the same one. When Loot Sense updates
 itself, it checks that too, and that the setup is signed with my own key. If
 either is wrong, it doesn't run it.
 
-**Is it free?**
+</details>
+
+<details>
+<summary><b>Is it free?</b></summary>
+
 Yes, completely: no ads, no premium version, no account. If it saves you some
 currency and you'd like to say thanks, there's a Ko-fi link below.
+
+</details>
 
 ## Support
 

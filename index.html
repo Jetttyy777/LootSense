@@ -82,6 +82,7 @@ header .gold{margin-left:auto;min-height:44px;padding:0 20px;font-size:15px}
 .clip{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(26px,4vw,60px);align-items:center;padding-block:clamp(44px,5.5vw,84px)}
 .clip.flip{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);padding-top:0}
 .clip.flip+.clip{padding-top:0}
+.film{padding-block:8px 72px}.film h2{margin-bottom:24px}.film video{width:100%;height:auto;aspect-ratio:16/9;border-radius:16px;border:1px solid var(--line);background:#000}
 .clip video{width:100%;aspect-ratio:16/9;border-radius:16px;border:1px solid var(--line);background:#000}
 .clip p{color:var(--dim);margin-top:18px;max-width:32em}
 
@@ -143,6 +144,11 @@ footer p{flex-basis:100%;max-width:62em}
   </div>
 </section>
 
+<section class="wrap film" id="video">
+  <h2>See it in 37 seconds</h2>
+  <video src="vid/top6.mp4" poster="vid/top6.jpg" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="Loot Sense marks a bag, prices a dagger, marks the best pillar reward and says to skip a waystone"></video>
+</section>
+
 <section class="glow" id="prices"><div class="wrap prices">
   <div class="head"><h2>One price to list at, and how sure it is</h2>
   <p>It looks up what people ask for the same kind of item, then gives you one number. Under it there's a lower price for a quick sale and a higher one if you can wait. Junk just says vendor it.</p></div>
@@ -164,11 +170,21 @@ footer p{flex-basis:100%;max-width:62em}
   <div><h2>Makes your loot filter</h2><p>Pick how much junk you still want to see, look at it before you save, and it follows you from act 1 to maps.</p></div>
 </section>
 
+<section class="wrap clip flip" id="pillars">
+  <div><h2>Take the best Expedition reward</h2><p>Open the Runeshape Combinations book, press F5 to see what the rewards are worth, times how many you get. The best one is marked. It doesn't use your trade searches.</p></div>
+  <img class="window" src="img/runeshapes.webp" width="1090" height="620" loading="lazy" alt="The Runeshape Combinations book with a price next to each reward, and 3 Greater Chaos Orbs for about 197 exalted marked as the best">
+</section>
+
+<section class="wrap clip" id="waystones">
+  <img class="window" src="img/waystone.webp" width="1430" height="690" loading="lazy" alt="A tier 15 waystone and the card next to it: skip it, it lowers your maximum resistances and you marked that one">
+  <div><h2>Know if a waystone is worth it</h2><p>Press F7 on one to see its mods and the loot it adds. Mark the mods your build can't run, and it says skip it on every waystone that has one.</p></div>
+</section>
+
 <section class="keys"><div class="wrap">
   <div><h2>The keys you'll use</h2><p>The card shows up over the game without pulling you out of it. You can drag it where you want. Nothing shows? Set the game to Windowed Fullscreen.</p></div>
   <dl>
     <div><dt><kbd>Ctrl+C</kbd></dt><dd>Prices the item under your mouse. Up to three more can wait in line.</dd></div>
-    <div><dt><kbd>F5</kbd></dt><dd>Put your mouse on a piece of gear and press it: wear it, keep it, scrap it, identify it or sell it to the vendor. Press it off your items to see the marks on your whole bag. Uses no trade searches.</dd></div>
+    <div><dt><kbd>F5</kbd></dt><dd>Put your mouse on a piece of gear and press it: wear it, keep it, scrap it, identify it or sell it to the vendor. Press it off your items to see the marks on your whole bag, or with an Expedition pillar's book open to see what each reward is worth. Uses no trade searches.</dd></div>
     <div><dt><kbd>F7</kbd></dt><dd>On a waystone: run it, careful or skip it, with its loot and mods. Click a mod you can't run and it remembers. Uses no trade searches.</dd></div>
     <div><dt><kbd>F3</kbd></dt><dd>Shows what your build still needs, right in the game. Pick your guide in the app first.</dd></div>
     <div><dt><kbd>F6</kbd></dt><dd>Reloads your loot filter by typing the chat command for you, so close the chat first. The first time, pick LootSense in the game: Options &gt; Game &gt; Item Filter. Loot Sense makes that filter for you, with live prices updated every 30 minutes.</dd></div>
@@ -200,7 +216,7 @@ footer p{flex-basis:100%;max-width:62em}
 
 <footer><div class="wrap">
   <a href="https://github.com/Jetttyy777/LootSense">GitHub</a><a href="https://discord.gg/UG6cBc8W6D">Discord</a><a href="https://ko-fi.com/jet777">Ko-fi</a><a href="https://github.com/Jetttyy777/LootSense/blob/main/CHANGELOG.md">What's new</a><a href="price-check/">How to price check in PoE2</a>
-  <p>I make Loot Sense in my spare time. It isn't made or approved by Grinding Gear Games. Path of Exile 2 and its art belong to them.</p>
+  <p>I make Loot Sense in my spare time. It isn't affiliated with or endorsed by Grinding Gear Games. Path of Exile 2 and its art belong to them.</p>
 </div></footer>
 
 <script>

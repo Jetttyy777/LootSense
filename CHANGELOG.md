@@ -1,5 +1,32 @@
 # Changelog
 
+## 1.9.3 - 2027-01-01
+
+### The loot filter knows which bases sell
+- **It no longer goes only by your own checks.** The app gets a small list of bases a few times a day. When prices move, your filter moves too.
+- **Gold items on bases that sell every day are loud in every version**, "Only money" too, even with low mods.
+- Gold items with low mods on bases nobody pays for are small in "Normal" and "Strict", and hidden in "Only money". Rings, amulets and belts only get small.
+- In "Strict" and "Only money", a gold item isn't loud anymore just because it's item level 82. Its base has to sell, it has to drop with good mods, or it has to fit your build. Rings, amulets and belts stay loud, unless nobody pays for that base.
+- White items with an extra socket or more than 20% quality no longer all look the same. The ones that ask a lot stand out, the ones under 5 exalted are small.
+- Plain white bases are loud or small by what they ask right now. In "Strict" and "Only money" some of the cheapest ones are hidden.
+- In the campaign the list never hides anything, it only makes good finds louder.
+- After the update, give the app a few minutes, then press F6 in game to load the new filter.
+
+### Prices
+- When the same item with rolls as good as yours has been up for a day at least a quarter cheaper and nobody bought it, yours is priced like that one.
+- A check the trade limit stops early no longer shows a price made from only a few items on other bases. It says the trade limit stopped it, and the app checks it again by itself.
+- A weapon with a rare special mod is no longer priced by other bases alone. When a stronger one on the same base has been unsold for days, the price goes down to that one. (Thanks to the player who shared that crossbow!)
+- White items the game calls "Exceptional" get a price again.
+- A blue weapon or armour piece under item level 60 no longer says "list it at 10ex" when nobody sells that exact base but plenty of people sell similar ones.
+- The shop no longer says "raise" for a weapon when everything it was compared to hits a lot harder.
+- If shop watch is on, the app prices your listings again after the update, so some of the advice can change.
+
+### Smaller things
+- The My build tab switches to your other character by itself once that one has levelled up twice. Before, it stayed on the first one until you pressed "Not you?".
+- F5 on your bag no longer says "Keep it" about an item that only gives a few points of a stat and costs you more than that.
+- The first check after you start the app is up to a second faster.
+- **The app counts itself**, so I know how many people use it: once a day its version and if it's the first time this week, this month or ever, and every 10 minutes that it's open. No name, no number, nothing about you. If you said no to sharing it doesn't count you, and you can turn it off in Settings.
+
 ## 1.9.2 - 2026-12-31
 
 ### New: what the Expedition pillar rewards are worth

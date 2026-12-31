@@ -189,7 +189,8 @@ pick **LootSense** in the game: Options > Game > Item Filter. After that, press
 **F6** in game with the chat closed.
 
 By itself it shows less with every act, and less again as your map tiers go up.
-Or pick one for all your maps: Fresh, Normal, Strict or Only money. The files live
+Or pick one for all your maps: Fresh, Normal, Strict or Only money. It knows which
+bases sell right now, from a list the app gets a few times a day. The files live
 in `Documents\My Games\Path of Exile 2`. Already following NeverSink's
 **4-Very-Strict** on pathofexile.com? Then **LootSense-NeverSink** works too.
 
@@ -211,8 +212,9 @@ files; F6, which types one chat command (`/reloaditemfilter`) when you press it;
 F7 for waystones, and your own price check key if you set one, which each press
 Ctrl+C once when you press them. The My build and Loot filter tabs also read files already on your
 PC: your guide and the build you saved in Path of Building. The app reads the end of
-the game's log on your PC too, for three things: your level-ups, the area you're in
-and the shop's "Sold it!" lines for your own sales. The log itself is never sent. If
+the game's log on your PC too, for four things: your level-ups, the area you're in,
+the shop's "Sold it!" lines for your own sales, and who joined or left your area, so
+it doesn't take another player for you. The log itself is never sent. If
 you share logs, the app may also look up the game's language in its settings file.
 
 </details>
@@ -277,7 +279,8 @@ backups.
 - **My own server** (loot-sense-share.jetlabs.workers.dev): your price checks, how
   your shop does and the app's logs, only if you said yes to sharing or when you
   press **Wrong price?** or **Send my logs once**. **Delete what I sent** goes
-  there too.
+  there too. The app also gets the filter's list of bases that sell from there, and
+  counts itself there (see the next question).
 
 Each request names the app and its version. Apart from your account name on the
 trade site and what you choose to share with me, nothing about you or your PC is
@@ -289,16 +292,23 @@ of Exile item; anything else you copy is ignored.
 <details>
 <summary><b>Do you get anything from my PC?</b></summary>
 
-Only if you say yes. Loot Sense asks once if you want to help me fix wrong prices
+I only get your price checks, shop and logs if you say yes. Loot Sense asks once if you want to help me fix wrong prices
 and bugs. If you do, I get your price checks, how your shop does and the app's
 logs. The logs also say when the app was running, how busy your PC was in a freeze
 and if the game was in front, your Windows version, screen scaling, game language
 and some of the app's settings. No account names, no chat,
 no screenshots. It's all under a random number and gone after 60 days. In Settings
 you can see everything that's sent, turn it off and delete what you sent. With
-sharing off, only two buttons send me something, and only when you press them:
+sharing off, two buttons still send me something, but only when you press them:
 **Wrong price?** on a price card sends that one check, and **Send my logs once**
 in Settings sends the last 3 days of logs and how your shop does.
+
+The app also counts itself, so I know how many people use it: once a day its
+version and if it's the first time this week, this month or ever, and every 10
+minutes that it's open. There's no number or name with it, so I can't tell who it
+was. To stop fake counts, my server keeps a scrambled code of your internet
+address for up to two days. It doesn't count you if you said no to sharing, and
+you can turn it off in Settings.
 
 </details>
 
@@ -307,7 +317,7 @@ in Settings sends the last 3 days of logs and how your shop does.
 
 Download only from this page. Each release lists a SHA-256 checksum: in
 PowerShell, `Get-FileHash` on the file you downloaded (for example `Get-FileHash
-LootSense-Setup-1.9.2.exe`) should print the same one. When Loot Sense updates
+LootSense-Setup-1.9.3.exe`) should print the same one. When Loot Sense updates
 itself, it checks that too, and that the setup is signed with my own key. If
 either is wrong, it doesn't run it.
 
@@ -335,5 +345,8 @@ Found a bug or have an idea? [Open an issue](../../issues/new/choose), or come s
 
 Free to use. Please don't re-upload, sell or rebrand it. Share the link to this
 page instead. See [LICENSE.txt](LICENSE.txt).
+
+Part of the loot filter's list: Data from [Exile Workbench](https://exileworkbench.com),
+https://exileworkbench.com ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), mixed with other data).
 
 Not affiliated with or endorsed by Grinding Gear Games.

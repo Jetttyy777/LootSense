@@ -97,10 +97,10 @@ https://github.com/user-attachments/assets/59742e1d-5ff0-4416-982a-fae196af8ae5
 <details>
 <summary><b>Updates, the portable version and closing it</b></summary>
 
-You only do this once. Once a new version has been out for a day, Loot Sense
-installs it when you open the app, and your settings stay. Don't want to wait?
-Click the gold arrow at the top. You can turn both off in Settings; without the
-arrow it doesn't update itself either.
+You only do this once. When there's a new version, Loot Sense installs it when
+you open the app, and your settings stay. Is the app open already? Click the
+gold arrow at the top. You can turn both off in Settings; without the arrow it
+doesn't update itself either.
 
 Coming from a version before 1.8.0, run the new setup once more by hand: it
 closes Loot Sense, updates it and keeps your settings.
@@ -317,7 +317,7 @@ you can turn it off in Settings.
 
 Download only from this page. Each release lists a SHA-256 checksum: in
 PowerShell, `Get-FileHash` on the file you downloaded (for example `Get-FileHash
-LootSense-Setup-1.9.3.exe`) should print the same one. When Loot Sense updates
+LootSense-Setup-1.9.4.exe`) should print the same one. When Loot Sense updates
 itself, it checks that too, and that the setup is signed with my own key. If
 either is wrong, it doesn't run it.
 

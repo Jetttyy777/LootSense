@@ -1,5 +1,43 @@
 # Changelog
 
+## 1.9.4 - 2027-01-01
+
+### Uniques
+- **A unique that comes with a skill is priced by the level of that skill.** A Gloomform with Level 20 Shadow Illusion said 1 chaos, because it was compared with level 18 ones. Level 20 ones asked 14 divine and up.
+- **Uniques that drop in different versions under the same name are only compared with their own version.** A Vertex with "Skill Gems have no Attribute Requirements" asked 7 divine and more, and the app said 1. Same for Morior Invictus, Split Personality, The Adorned, Rite of Passage, Voices, Sunsplinter and more.
+- When nobody sells your version, the app says so and never tells you to vendor it.
+- A unique with a skill that isn't corrupted is only compared with others that aren't corrupted, because those still take Jeweller's Orbs.
+- A unique priced far under what it usually asks says so on the card.
+
+### Other prices
+- Three prices players told me were wrong are fixed. Thank you, keep pressing that button!
+  - When nobody sells a weapon like yours on the same base and the price looks high, it's compared with weapons that hit as hard. A level 48 Lead Trap said 1,959 exalted. Ones with its damage ask 10 to 19.
+  - Curse Magnitudes counts on wands, staves and foci. A good lightning wand with it asks 9 divine and more, and the app said 1.
+  - One cheap item on another base no longer sets the price when everybody else asks a lot more.
+- When a gold item looks too cheap for a base that sells every day, the app makes one more exact search by itself. Only when there's room on the trade limit.
+- White rings, amulets and belts from item level 80 up are only compared with their own base at the same item level or higher. A level 82 one often asks 20 exalted where a level 80 one asks 1. From 82 up they all count as 82.
+- Jewels with a rare mod from Liquid Emotions, like "+1 Prefix Modifier allowed", are no longer compared with plain ones.
+- A cheap Djinn Barya or Inscribed Ultimatum says "Vendor it" once your character is level 80. It kept saying you may need it for your ascendancy.
+- A stat that sits on two mods, like life, counts as one good mod, not two.
+- Some uniques and weapons take one more search now, so those checks can take a little longer.
+
+### The Expedition pillar
+- Gems in the list, like "Skill Level 20: Grim Pillars", no longer say "couldn't read it".
+- Gems in that list have a price. The app asks the trade site once for each gem in the list you have open, and again after six hours. The prices come in one by one.
+- A Verisium Pile says that it can't be sold.
+
+### Your shop
+- **Things that sell while your PC is off count as sold.** When a few were gone at once, the app thought you took them out yourself. Now it goes by the second each one left.
+- "Your items sell in" counts until the moment an item sold, not until you opened the app again.
+- The shop no longer tells you to cut a price to less than half on a guess, when nobody sells one like yours or its base sells every day. It goes down in small steps instead.
+- If shop watch is on, the app prices your listings again after the update, so some of the advice can change.
+
+### Settings
+- "Say vendor it under" has three numbers now: for what sells within hours, for what takes about a day, and for what takes days. Your old number is in all three until you change one.
+- When your three numbers aren't the same, the card says when something sells within hours, and which number it went by when it says vendor it.
+- There's also a switch that sets the three by itself, by what a divine costs today. With shop watch on, it also goes by how fast things sell. It's off until you turn it on.
+- From this version on, a new version installs itself the next time you open the app. No more waiting a day.
+
 ## 1.9.3 - 2027-01-01
 
 ### The loot filter knows which bases sell
